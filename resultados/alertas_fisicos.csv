@@ -1,0 +1,12 @@
+﻿indicador,valor
+Lotes acima de 80 pontos,1122.0
+Acima de 80 com algum alerta físico,309.0
+% dos lotes acima de 80 com algum alerta,27.540106951871657
+Acima de 80 com defeito da categoria 1,144.0
+Acima de 80 com mais de 5 defeitos da categoria 2,168.0
+Acima de 80 com quakers,84.0
+Lotes com quakers,94.0
+Lotes com quakers no perfil C,81.0
+Lotes do Brasil no perfil C,20.0
+Proprietários desses lotes,5.0
+Lotes do maior proprietário entre eles,12.0

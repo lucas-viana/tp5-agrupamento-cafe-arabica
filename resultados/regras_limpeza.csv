@@ -1,0 +1,7 @@
+﻿Regra,Quantidade
+Lotes na base original,1311
+Lotes removidos: todas as notas zeradas,1
+Umidade = 0 tratada como ausente,252
+Altitude fora de 200-2500 m tratada como ausente,49
+Altitude já ausente na base,227
+Lotes após a limpeza,1310

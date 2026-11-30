@@ -1,0 +1,1311 @@
+﻿,conjunto,perfil,Country.of.Origin,Processing.Method,Total.Cup.Points,Quakers,Category.One.Defects,Category.Two.Defects
+1,treino,A,Ethiopia,Washed / Wet,90.58,0.0,0,0
+2,treino,A,Ethiopia,Washed / Wet,89.92,0.0,0,1
+3,treino,A,Guatemala,,89.75,0.0,0,0
+4,treino,A,Ethiopia,Natural / Dry,89.0,0.0,0,2
+5,treino,A,Ethiopia,Washed / Wet,88.83,0.0,0,2
+6,treino,A,Brazil,Natural / Dry,88.83,0.0,0,1
+10,treino,A,Ethiopia,Natural / Dry,88.25,0.0,0,4
+11,treino,A,Ethiopia,Natural / Dry,88.08,0.0,0,1
+12,treino,A,United States,Washed / Wet,87.92,0.0,0,0
+13,treino,A,United States,Washed / Wet,87.92,0.0,0,0
+14,treino,A,United States (Hawaii),,87.92,0.0,0,2
+16,treino,A,United States,Washed / Wet,87.58,0.0,0,0
+17,treino,A,Indonesia,,87.42,0.0,0,0
+19,treino,A,China,Washed / Wet,87.25,0.0,0,0
+20,treino,A,Ethiopia,Natural / Dry,87.25,0.0,0,8
+21,treino,A,United States,Washed / Wet,87.25,0.0,0,0
+22,treino,A,Costa Rica,Washed / Wet,87.17,0.0,0,2
+23,treino,A,Mexico,Washed / Wet,87.17,0.0,0,0
+24,treino,A,United States,Washed / Wet,87.08,0.0,0,0
+25,treino,A,Ethiopia,Natural / Dry,87.08,0.0,0,1
+26,treino,A,Brazil,Natural / Dry,86.92,0.0,0,2
+28,treino,A,Uganda,Washed / Wet,86.83,0.0,0,1
+30,treino,A,Taiwan,Pulped natural / honey,86.58,0.0,0,0
+31,treino,A,Nicaragua,,86.58,0.0,0,2
+32,treino,A,"Tanzania, United Republic Of",Natural / Dry,86.5,0.0,0,1
+33,treino,A,Brazil,Natural / Dry,86.42,0.0,0,2
+34,treino,A,Costa Rica,Washed / Wet,86.33,0.0,0,0
+35,treino,A,Ethiopia,Natural / Dry,86.25,0.0,0,3
+36,treino,A,Kenya,Washed / Wet,86.25,0.0,0,1
+37,treino,A,United States (Hawaii),Natural / Dry,86.25,0.0,1,4
+38,treino,A,United States (Hawaii),,86.25,0.0,2,1
+40,treino,A,United States,Washed / Wet,86.17,0.0,0,0
+41,treino,A,Thailand,Washed / Wet,86.17,0.0,1,9
+42,treino,A,Brazil,,86.17,0.0,0,2
+43,treino,A,Brazil,,86.17,0.0,0,3
+44,treino,A,Taiwan,Semi-washed / Semi-pulped,86.08,0.0,0,0
+46,treino,A,Brazil,Semi-washed / Semi-pulped,86.08,0.0,0,2
+48,treino,A,Colombia,Washed / Wet,86.0,0.0,1,1
+49,treino,A,Kenya,Washed / Wet,86.0,0.0,0,1
+50,treino,A,Uganda,Washed / Wet,86.0,0.0,0,0
+52,treino,A,United States (Hawaii),,86.0,0.0,0,0
+53,treino,A,Guatemala,Washed / Wet,85.92,1.0,0,3
+54,treino,A,Uganda,Natural / Dry,85.92,0.0,0,0
+55,treino,A,Colombia,Washed / Wet,85.92,0.0,1,0
+56,treino,A,Panama,Washed / Wet,85.83,1.0,0,0
+57,treino,A,Ethiopia,Washed / Wet,85.83,0.0,0,4
+58,treino,A,Guatemala,Washed / Wet,85.83,0.0,0,3
+59,treino,A,Guatemala,Washed / Wet,85.83,0.0,0,1
+60,treino,C,Ethiopia,Natural / Dry,85.75,4.0,0,7
+61,treino,A,Peru,Washed / Wet,85.75,0.0,4,6
+62,treino,A,Papua New Guinea,Washed / Wet,85.75,0.0,0,1
+63,treino,A,El Salvador,Washed / Wet,85.58,0.0,0,3
+64,treino,A,El Salvador,Semi-washed / Semi-pulped,85.58,0.0,0,0
+65,treino,A,United States (Hawaii),Natural / Dry,85.58,0.0,0,1
+66,treino,A,Panama,Natural / Dry,85.5,0.0,2,2
+67,treino,A,Kenya,Natural / Dry,85.5,0.0,0,3
+68,treino,A,Ethiopia,Natural / Dry,85.5,0.0,0,7
+69,treino,A,Uganda,Washed / Wet,85.5,0.0,0,1
+70,treino,A,Guatemala,Washed / Wet,85.5,0.0,0,1
+71,treino,A,Ethiopia,Washed / Wet,85.42,0.0,0,18
+73,treino,A,United States (Hawaii),Natural / Dry,85.42,0.0,4,6
+74,treino,A,Brazil,Semi-washed / Semi-pulped,85.42,0.0,0,1
+75,treino,A,El Salvador,,85.42,0.0,0,0
+76,treino,A,China,Natural / Dry,85.33,0.0,0,0
+77,treino,A,Guatemala,Natural / Dry,85.33,0.0,0,1
+78,treino,A,Costa Rica,Washed / Wet,85.33,0.0,0,0
+79,treino,A,Costa Rica,Washed / Wet,85.33,0.0,0,2
+80,treino,A,Kenya,Washed / Wet,85.33,0.0,0,2
+84,treino,C,Guatemala,,85.25,2.0,0,2
+85,treino,A,Colombia,Washed / Wet,85.25,0.0,0,0
+86,treino,A,Colombia,Natural / Dry,85.25,0.0,0,2
+87,treino,A,Indonesia,Semi-washed / Semi-pulped,85.17,0.0,0,3
+88,treino,A,Guatemala,Washed / Wet,85.17,0.0,0,7
+89,treino,A,Ethiopia,Natural / Dry,85.08,1.0,0,8
+90,treino,A,Colombia,Natural / Dry,85.08,0.0,0,0
+91,treino,A,Ethiopia,Natural / Dry,85.08,0.0,2,7
+92,treino,A,United States (Hawaii),Natural / Dry,85.08,0.0,2,2
+93,treino,A,Colombia,Natural / Dry,85.08,0.0,0,8
+94,treino,A,United States (Hawaii),,85.08,0.0,1,7
+96,treino,A,United States (Hawaii),,85.08,0.0,0,0
+97,treino,A,Uganda,Washed / Wet,85.0,0.0,0,1
+100,treino,A,Mexico,Washed / Wet,85.0,0.0,0,3
+101,treino,C,Kenya,Washed / Wet,85.0,5.0,0,7
+102,treino,A,Kenya,Washed / Wet,85.0,0.0,0,5
+103,treino,A,Brazil,Natural / Dry,85.0,0.0,0,3
+104,treino,A,Mexico,,85.0,0.0,0,0
+105,treino,A,United States (Hawaii),,85.0,0.0,0,1
+106,treino,A,Guatemala,,85.0,0.0,0,1
+109,treino,A,Taiwan,Semi-washed / Semi-pulped,84.92,0.0,0,0
+110,treino,A,"Tanzania, United Republic Of",Washed / Wet,84.92,0.0,0,2
+112,treino,A,Mexico,Semi-washed / Semi-pulped,84.92,0.0,0,0
+113,treino,A,Brazil,Natural / Dry,84.92,0.0,0,2
+114,treino,A,Brazil,Natural / Dry,84.92,0.0,0,2
+115,treino,A,Kenya,,84.92,0.0,1,9
+116,treino,A,Taiwan,Natural / Dry,84.83,0.0,0,0
+117,treino,A,Uganda,Natural / Dry,84.83,0.0,0,1
+118,treino,A,United States (Hawaii),Natural / Dry,84.83,0.0,3,15
+120,treino,A,Ethiopia,,84.83,0.0,0,4
+122,treino,A,Kenya,Washed / Wet,84.75,0.0,0,0
+123,treino,A,Honduras,Washed / Wet,84.75,0.0,0,4
+124,treino,A,El Salvador,,84.75,0.0,0,3
+125,treino,A,Nicaragua,,84.75,0.0,0,2
+129,treino,A,Costa Rica,Washed / Wet,84.67,0.0,0,2
+130,treino,A,Guatemala,Washed / Wet,84.67,0.0,0,1
+132,treino,A,Ethiopia,Washed / Wet,84.67,0.0,0,3
+133,treino,A,Costa Rica,Other,84.67,0.0,0,1
+134,treino,A,Costa Rica,Washed / Wet,84.67,0.0,0,4
+135,treino,A,Costa Rica,Washed / Wet,84.67,0.0,1,10
+136,treino,A,Taiwan,Washed / Wet,84.67,0.0,0,0
+137,treino,A,Colombia,Washed / Wet,84.67,0.0,0,0
+138,treino,A,Kenya,Washed / Wet,84.67,0.0,0,0
+139,treino,A,Guatemala,Washed / Wet,84.67,0.0,0,4
+140,treino,A,Guatemala,Washed / Wet,84.67,0.0,0,4
+141,treino,A,Mexico,Washed / Wet,84.67,0.0,0,3
+142,treino,A,Uganda,Washed / Wet,84.67,0.0,0,3
+143,treino,A,Peru,,84.67,0.0,0,3
+148,treino,A,Kenya,Washed / Wet,84.58,0.0,0,2
+149,treino,A,Guatemala,Washed / Wet,84.58,0.0,0,1
+150,treino,A,Guatemala,Washed / Wet,84.58,0.0,0,0
+151,treino,A,Colombia,Washed / Wet,84.58,0.0,0,0
+153,treino,A,Kenya,Washed / Wet,84.58,0.0,0,0
+154,treino,A,Colombia,Washed / Wet,84.58,0.0,0,2
+155,treino,A,Costa Rica,Semi-washed / Semi-pulped,84.58,0.0,0,2
+156,treino,A,Colombia,Washed / Wet,84.58,0.0,0,6
+157,treino,A,Brazil,Semi-washed / Semi-pulped,84.58,0.0,0,2
+158,treino,A,Brazil,Semi-washed / Semi-pulped,84.58,0.0,0,1
+159,treino,A,Costa Rica,Washed / Wet,84.5,0.0,0,2
+160,treino,A,Uganda,Washed / Wet,84.5,0.0,0,1
+161,treino,A,China,Washed / Wet,84.5,0.0,0,1
+163,treino,A,Colombia,Washed / Wet,84.5,0.0,1,0
+164,treino,A,China,Washed / Wet,84.5,0.0,0,2
+165,treino,A,Guatemala,Washed / Wet,84.5,0.0,0,2
+166,treino,A,Kenya,Washed / Wet,84.5,0.0,0,0
+167,treino,A,Mexico,Washed / Wet,84.5,0.0,0,0
+169,treino,A,Guatemala,Washed / Wet,84.5,0.0,0,2
+170,treino,A,Brazil,,84.5,0.0,0,4
+171,treino,A,Brazil,,84.5,0.0,2,0
+172,treino,A,Costa Rica,Washed / Wet,84.42,0.0,0,3
+174,treino,A,Colombia,Natural / Dry,84.42,0.0,0,1
+176,treino,A,Taiwan,Washed / Wet,84.42,0.0,0,0
+177,treino,A,United States (Hawaii),Natural / Dry,84.42,0.0,0,1
+178,treino,A,Mexico,Washed / Wet,84.42,0.0,2,4
+180,treino,A,Kenya,Washed / Wet,84.33,0.0,0,4
+182,treino,C,Colombia,Washed / Wet,84.33,3.0,0,5
+185,treino,A,Colombia,Natural / Dry,84.33,0.0,6,0
+186,treino,A,Colombia,Washed / Wet,84.33,0.0,0,0
+187,treino,A,Mexico,Washed / Wet,84.33,0.0,0,1
+188,treino,A,Brazil,,84.33,0.0,0,4
+189,treino,A,Brazil,,84.33,0.0,0,2
+190,treino,A,Ethiopia,,84.33,0.0,0,1
+191,treino,A,Guatemala,,84.33,0.0,1,1
+192,treino,A,Taiwan,Washed / Wet,84.25,0.0,0,0
+194,treino,A,Colombia,Natural / Dry,84.25,0.0,0,2
+195,treino,C,Guatemala,Washed / Wet,84.25,4.0,0,4
+196,treino,A,Guatemala,Washed / Wet,84.25,0.0,0,1
+197,treino,A,China,Natural / Dry,84.25,0.0,0,1
+200,treino,A,Colombia,Washed / Wet,84.25,0.0,0,0
+201,treino,A,Colombia,Natural / Dry,84.25,0.0,3,0
+203,treino,A,"Tanzania, United Republic Of",Washed / Wet,84.25,0.0,0,2
+204,treino,A,Guatemala,Other,84.25,0.0,0,1
+205,treino,A,Colombia,Washed / Wet,84.25,0.0,0,2
+206,treino,A,United States (Hawaii),Natural / Dry,84.25,0.0,1,1
+207,treino,A,Mexico,Semi-washed / Semi-pulped,84.25,0.0,0,1
+208,treino,A,Mexico,Washed / Wet,84.25,0.0,0,0
+210,treino,A,Uganda,Natural / Dry,84.25,0.0,4,29
+211,treino,A,Guatemala,Washed / Wet,84.17,0.0,0,1
+214,treino,A,Guatemala,Washed / Wet,84.17,0.0,0,6
+215,treino,C,Guatemala,Washed / Wet,84.17,1.0,0,10
+216,treino,A,Guatemala,Washed / Wet,84.17,0.0,0,2
+219,treino,A,Brazil,Natural / Dry,84.17,0.0,0,16
+220,treino,A,Costa Rica,Washed / Wet,84.17,0.0,0,0
+221,treino,A,Ethiopia,Natural / Dry,84.17,0.0,0,5
+222,treino,A,"Tanzania, United Republic Of",Washed / Wet,84.17,0.0,0,0
+223,treino,A,Colombia,Washed / Wet,84.17,0.0,0,4
+224,treino,A,Guatemala,Washed / Wet,84.17,0.0,0,0
+225,treino,A,Kenya,Washed / Wet,84.17,0.0,0,0
+226,treino,A,Brazil,Natural / Dry,84.17,0.0,0,3
+227,treino,A,Guatemala,Washed / Wet,84.17,0.0,0,4
+228,treino,A,El Salvador,Natural / Dry,84.17,0.0,0,2
+229,treino,A,Colombia,Washed / Wet,84.17,0.0,0,2
+230,treino,A,Guatemala,Natural / Dry,84.17,0.0,0,2
+231,treino,A,Uganda,Washed / Wet,84.17,0.0,0,1
+232,treino,A,Indonesia,Natural / Dry,84.13,0.0,0,0
+233,treino,C,Colombia,Washed / Wet,84.08,3.0,1,3
+234,treino,A,Taiwan,Washed / Wet,84.08,0.0,0,4
+235,treino,A,Guatemala,Washed / Wet,84.08,0.0,0,4
+237,treino,A,Guatemala,Washed / Wet,84.08,0.0,0,10
+238,treino,A,United States (Hawaii),Natural / Dry,84.08,0.0,1,9
+239,treino,A,Mexico,Washed / Wet,84.08,0.0,1,10
+240,treino,A,Ethiopia,Natural / Dry,84.08,0.0,0,15
+242,treino,C,Ethiopia,Natural / Dry,84.0,11.0,3,1
+244,treino,A,Guatemala,Washed / Wet,84.0,0.0,0,7
+245,treino,A,Colombia,Washed / Wet,84.0,0.0,2,7
+246,treino,A,Guatemala,Natural / Dry,84.0,0.0,0,1
+247,treino,A,Guatemala,Other,84.0,0.0,0,0
+248,treino,A,Colombia,Washed / Wet,84.0,0.0,0,0
+249,treino,A,Colombia,Natural / Dry,84.0,0.0,0,0
+251,treino,A,Ethiopia,Natural / Dry,84.0,0.0,4,40
+252,treino,A,Brazil,Natural / Dry,84.0,0.0,0,0
+253,treino,A,Colombia,Washed / Wet,84.0,0.0,0,1
+255,treino,A,Thailand,Washed / Wet,84.0,0.0,0,0
+256,treino,A,Kenya,Washed / Wet,84.0,0.0,0,0
+257,treino,A,Uganda,Washed / Wet,84.0,0.0,10,26
+258,treino,A,Thailand,,84.0,0.0,0,0
+259,treino,A,Brazil,Natural / Dry,83.92,0.0,0,3
+260,treino,A,Mexico,Washed / Wet,83.92,0.0,0,5
+261,treino,A,Thailand,Natural / Dry,83.92,0.0,0,1
+262,treino,C,Brazil,Natural / Dry,83.92,2.0,0,7
+263,treino,A,Taiwan,Washed / Wet,83.92,0.0,0,3
+264,treino,A,Colombia,,83.92,0.0,1,2
+265,treino,C,Colombia,,83.92,3.0,1,5
+266,treino,A,Taiwan,Natural / Dry,83.92,0.0,0,0
+267,treino,A,Colombia,Washed / Wet,83.92,0.0,0,0
+268,treino,A,Colombia,Washed / Wet,83.92,0.0,1,1
+270,treino,A,Taiwan,Washed / Wet,83.92,0.0,0,0
+271,treino,A,Colombia,Natural / Dry,83.92,0.0,0,3
+272,treino,A,Mexico,Washed / Wet,83.92,0.0,10,32
+274,treino,A,Mexico,Washed / Wet,83.92,0.0,0,2
+275,treino,A,Colombia,Washed / Wet,83.83,0.0,1,6
+277,treino,A,Costa Rica,Washed / Wet,83.83,0.0,0,0
+278,treino,C,Guatemala,Washed / Wet,83.83,7.0,0,6
+279,treino,A,Taiwan,,83.83,0.0,0,0
+280,treino,A,Brazil,Natural / Dry,83.83,0.0,0,0
+281,treino,A,Taiwan,Washed / Wet,83.83,0.0,0,1
+282,treino,A,Ethiopia,Natural / Dry,83.83,0.0,0,4
+283,treino,A,Brazil,Semi-washed / Semi-pulped,83.83,0.0,0,1
+284,treino,A,Costa Rica,Washed / Wet,83.83,0.0,0,3
+285,treino,A,Guatemala,Washed / Wet,83.83,0.0,0,1
+286,treino,A,Brazil,Natural / Dry,83.83,0.0,0,0
+288,treino,A,Colombia,Washed / Wet,83.83,0.0,0,1
+289,treino,A,Guatemala,Washed / Wet,83.83,0.0,0,3
+292,treino,A,Brazil,Semi-washed / Semi-pulped,83.83,0.0,0,3
+294,treino,A,Thailand,,83.83,0.0,0,0
+296,treino,A,Kenya,Washed / Wet,83.75,0.0,0,2
+297,treino,A,Brazil,Natural / Dry,83.75,0.0,0,5
+298,treino,A,Colombia,Washed / Wet,83.75,0.0,0,1
+299,treino,A,Taiwan,Natural / Dry,83.75,0.0,0,0
+301,treino,C,China,Washed / Wet,83.75,1.0,0,2
+302,treino,A,Colombia,Natural / Dry,83.75,0.0,0,0
+303,treino,A,Uganda,Natural / Dry,83.75,0.0,0,0
+304,treino,A,United States (Puerto Rico),Washed / Wet,83.75,0.0,0,1
+306,treino,A,Colombia,Washed / Wet,83.75,0.0,0,3
+307,treino,A,Colombia,Washed / Wet,83.75,0.0,0,1
+308,treino,A,Colombia,Washed / Wet,83.75,0.0,0,3
+309,treino,A,United States (Hawaii),Natural / Dry,83.75,0.0,0,0
+310,treino,A,Mexico,Natural / Dry,83.75,0.0,5,5
+311,treino,A,Guatemala,Washed / Wet,83.75,0.0,0,1
+312,treino,A,Colombia,,83.75,0.0,0,1
+313,treino,A,Colombia,,83.75,0.0,0,1
+314,treino,A,United States (Hawaii),,83.75,0.0,0,0
+315,treino,A,Brazil,Natural / Dry,83.67,0.0,0,2
+316,treino,A,Kenya,Washed / Wet,83.67,0.0,0,0
+318,treino,A,Nicaragua,Washed / Wet,83.67,0.0,0,3
+319,treino,C,Brazil,Natural / Dry,83.67,2.0,0,3
+320,treino,A,Taiwan,Natural / Dry,83.67,0.0,0,0
+321,treino,A,Costa Rica,,83.67,0.0,0,1
+322,treino,A,Thailand,Washed / Wet,83.67,0.0,0,0
+323,treino,A,Colombia,Washed / Wet,83.67,0.0,0,4
+324,treino,A,Guatemala,Washed / Wet,83.67,0.0,0,0
+325,treino,A,Colombia,Washed / Wet,83.67,0.0,0,3
+327,treino,A,Guatemala,Washed / Wet,83.67,0.0,1,3
+328,treino,A,Guatemala,Washed / Wet,83.67,0.0,0,2
+329,treino,A,Colombia,Washed / Wet,83.67,0.0,0,1
+330,treino,A,Guatemala,Natural / Dry,83.67,0.0,0,1
+331,treino,A,Guatemala,Washed / Wet,83.67,0.0,0,13
+332,treino,A,Mexico,Washed / Wet,83.67,0.0,4,11
+333,treino,A,Indonesia,Washed / Wet,83.67,0.0,0,0
+334,treino,A,Guatemala,Washed / Wet,83.67,0.0,0,0
+335,treino,A,United States (Hawaii),,83.67,0.0,0,0
+336,treino,A,Brazil,Natural / Dry,83.58,0.0,0,5
+337,treino,C,Guatemala,Washed / Wet,83.58,1.0,0,0
+339,treino,C,China,Washed / Wet,83.58,1.0,0,4
+341,treino,A,Mexico,Washed / Wet,83.58,0.0,1,13
+342,treino,A,Ethiopia,Washed / Wet,83.58,0.0,0,7
+343,treino,A,Uganda,Washed / Wet,83.58,0.0,0,5
+344,treino,A,Colombia,Natural / Dry,83.58,0.0,0,0
+345,treino,A,Colombia,Washed / Wet,83.58,0.0,0,1
+346,treino,A,Colombia,Washed / Wet,83.58,0.0,0,0
+347,treino,A,Taiwan,Other,83.58,0.0,0,0
+350,treino,A,Colombia,Natural / Dry,83.58,0.0,0,4
+351,treino,A,Brazil,Semi-washed / Semi-pulped,83.58,0.0,0,2
+352,treino,A,Colombia,Washed / Wet,83.5,0.0,0,5
+353,treino,B,Taiwan,,83.5,0.0,0,0
+354,treino,A,Costa Rica,Washed / Wet,83.5,0.0,0,0
+355,treino,A,Colombia,Natural / Dry,83.5,0.0,0,0
+356,treino,C,Guatemala,Washed / Wet,83.5,2.0,0,5
+358,treino,B,"Tanzania, United Republic Of",Washed / Wet,83.5,0.0,0,21
+360,treino,A,Ethiopia,Natural / Dry,83.5,0.0,1,18
+361,treino,A,Colombia,Washed / Wet,83.5,0.0,1,0
+362,treino,A,Colombia,Washed / Wet,83.5,0.0,0,0
+363,treino,A,Guatemala,Washed / Wet,83.5,0.0,0,0
+364,treino,A,Colombia,Washed / Wet,83.5,0.0,2,0
+365,treino,A,Honduras,Natural / Dry,83.5,0.0,0,3
+366,treino,A,Colombia,Washed / Wet,83.5,0.0,1,1
+367,treino,A,Colombia,Washed / Wet,83.5,,0,2
+368,treino,B,Mexico,Natural / Dry,83.5,0.0,0,14
+369,treino,A,Mexico,Semi-washed / Semi-pulped,83.5,0.0,0,12
+371,treino,A,Guatemala,Washed / Wet,83.5,0.0,0,5
+374,treino,A,United States (Hawaii),,83.5,0.0,0,0
+375,treino,A,Indonesia,,83.5,0.0,0,0
+376,treino,C,Colombia,Washed / Wet,83.42,2.0,0,1
+377,treino,A,Guatemala,Washed / Wet,83.42,0.0,0,3
+378,treino,A,Colombia,Washed / Wet,83.42,0.0,0,2
+379,treino,A,Costa Rica,Washed / Wet,83.42,0.0,0,4
+380,treino,B,Taiwan,,83.42,0.0,0,0
+381,treino,A,Uganda,Washed / Wet,83.42,0.0,0,1
+384,treino,A,Colombia,Natural / Dry,83.42,0.0,4,0
+386,treino,B,"Tanzania, United Republic Of",Washed / Wet,83.42,0.0,0,4
+387,treino,A,Colombia,Washed / Wet,83.42,0.0,0,1
+388,treino,A,Guatemala,Natural / Dry,83.42,0.0,0,1
+389,treino,A,Guatemala,Washed / Wet,83.42,0.0,0,2
+390,treino,A,Guatemala,Washed / Wet,83.42,0.0,0,0
+391,treino,A,United States (Hawaii),Natural / Dry,83.42,0.0,0,2
+392,treino,A,Colombia,Washed / Wet,83.42,0.0,0,2
+393,treino,A,Colombia,,83.42,0.0,1,3
+394,treino,A,United States (Hawaii),,83.42,0.0,0,0
+395,treino,A,Thailand,,83.42,0.0,0,0
+396,treino,A,Mexico,,83.38,0.0,2,4
+397,treino,C,Colombia,Washed / Wet,83.33,1.0,0,0
+400,treino,A,Brazil,Semi-washed / Semi-pulped,83.33,0.0,1,5
+401,treino,B,Mexico,Washed / Wet,83.33,0.0,0,2
+402,treino,A,Colombia,Washed / Wet,83.33,0.0,0,1
+403,treino,B,"Tanzania, United Republic Of",Semi-washed / Semi-pulped,83.33,0.0,0,6
+404,treino,B,Mexico,Washed / Wet,83.33,0.0,0,0
+405,treino,B,Costa Rica,Washed / Wet,83.33,0.0,0,3
+406,treino,A,United States (Hawaii),Natural / Dry,83.33,0.0,0,1
+407,treino,B,Costa Rica,Washed / Wet,83.33,0.0,0,3
+408,treino,A,Peru,Washed / Wet,83.33,0.0,0,5
+409,treino,B,Haiti,Washed / Wet,83.33,0.0,0,4
+410,treino,A,Colombia,Natural / Dry,83.33,0.0,0,1
+411,treino,B,Guatemala,Washed / Wet,83.33,0.0,0,3
+412,treino,A,United States (Hawaii),Natural / Dry,83.33,0.0,0,4
+413,treino,B,Burundi,Washed / Wet,83.33,0.0,0,5
+414,treino,B,Colombia,Washed / Wet,83.33,0.0,0,1
+415,treino,A,United States (Hawaii),,83.33,0.0,0,0
+416,treino,A,United States (Hawaii),,83.33,0.0,0,0
+419,treino,B,Costa Rica,Washed / Wet,83.25,0.0,0,0
+420,treino,C,Guatemala,Washed / Wet,83.25,2.0,0,7
+421,treino,B,Uganda,Washed / Wet,83.25,0.0,0,1
+423,treino,B,Colombia,Natural / Dry,83.25,0.0,0,2
+424,treino,B,Mexico,Natural / Dry,83.25,0.0,0,2
+425,treino,B,Taiwan,Washed / Wet,83.25,0.0,0,0
+426,treino,B,Taiwan,Washed / Wet,83.25,0.0,0,0
+427,treino,B,Colombia,Natural / Dry,83.25,0.0,0,0
+428,treino,B,Guatemala,Washed / Wet,83.25,0.0,0,1
+429,treino,B,Colombia,Washed / Wet,83.25,0.0,0,1
+430,treino,B,Mexico,Washed / Wet,83.25,0.0,0,6
+431,treino,A,United States (Hawaii),Natural / Dry,83.25,0.0,0,4
+433,treino,B,Mexico,Washed / Wet,83.25,0.0,0,0
+434,treino,B,Guatemala,Washed / Wet,83.25,0.0,0,9
+435,treino,B,Brazil,Semi-washed / Semi-pulped,83.25,0.0,0,1
+436,treino,B,Colombia,Washed / Wet,83.25,0.0,0,1
+438,treino,A,Colombia,,83.25,0.0,0,0
+439,treino,B,Colombia,,83.25,0.0,0,1
+440,treino,A,Colombia,,83.25,0.0,0,1
+441,treino,B,Brazil,Natural / Dry,83.17,0.0,0,4
+442,treino,B,Guatemala,Washed / Wet,83.17,0.0,0,1
+443,treino,B,"Tanzania, United Republic Of",Washed / Wet,83.17,0.0,0,3
+444,treino,C,Peru,,83.17,1.0,0,0
+445,treino,B,Vietnam,Natural / Dry,83.17,0.0,0,0
+446,treino,C,Guatemala,Washed / Wet,83.17,2.0,2,3
+447,treino,C,Honduras,Washed / Wet,83.17,1.0,0,1
+448,treino,B,China,Washed / Wet,83.17,0.0,0,0
+449,treino,B,China,Washed / Wet,83.17,0.0,0,3
+451,treino,B,Guatemala,Washed / Wet,83.17,0.0,0,1
+452,treino,B,Guatemala,Washed / Wet,83.17,0.0,0,3
+453,treino,A,Kenya,Washed / Wet,83.17,0.0,0,1
+454,treino,B,Thailand,Washed / Wet,83.17,0.0,0,0
+455,treino,B,"Tanzania, United Republic Of",Washed / Wet,83.17,0.0,0,6
+457,treino,B,Uganda,Washed / Wet,83.17,0.0,0,0
+458,treino,B,Colombia,Washed / Wet,83.17,0.0,10,3
+459,treino,B,Honduras,Natural / Dry,83.17,0.0,0,5
+460,treino,B,Honduras,Natural / Dry,83.17,0.0,0,3
+461,treino,B,Guatemala,Washed / Wet,83.17,0.0,0,1
+462,treino,B,United States (Hawaii),Natural / Dry,83.17,0.0,0,0
+463,treino,B,"Tanzania, United Republic Of",Washed / Wet,83.17,0.0,0,1
+464,treino,B,Guatemala,Washed / Wet,83.17,0.0,0,2
+465,treino,B,Mexico,Washed / Wet,83.17,0.0,0,2
+466,treino,B,Mexico,Washed / Wet,83.17,0.0,3,8
+467,treino,B,Mexico,Washed / Wet,83.17,0.0,0,10
+469,treino,B,Mexico,Washed / Wet,83.17,0.0,0,5
+470,treino,B,Colombia,Washed / Wet,83.17,0.0,0,0
+472,treino,B,Brazil,Natural / Dry,83.17,0.0,0,1
+473,treino,B,Brazil,Natural / Dry,83.17,0.0,0,4
+475,treino,B,Brazil,Semi-washed / Semi-pulped,83.17,0.0,0,3
+476,treino,A,Brazil,,83.17,0.0,0,2
+477,treino,A,El Salvador,,83.17,0.0,0,3
+479,treino,C,Colombia,Washed / Wet,83.08,1.0,0,4
+481,treino,C,Brazil,Pulped natural / honey,83.08,2.0,0,2
+482,treino,B,Brazil,Natural / Dry,83.08,0.0,0,3
+483,treino,A,Taiwan,Natural / Dry,83.08,0.0,0,0
+485,treino,B,Brazil,Washed / Wet,83.08,0.0,0,1
+486,treino,B,Costa Rica,Washed / Wet,83.08,0.0,0,3
+487,treino,B,United States (Hawaii),Natural / Dry,83.08,0.0,0,8
+488,treino,B,Taiwan,Other,83.08,0.0,0,0
+489,treino,B,United States (Hawaii),Natural / Dry,83.08,0.0,0,0
+490,treino,B,Mexico,Washed / Wet,83.08,0.0,0,1
+491,treino,A,United States (Hawaii),Natural / Dry,83.08,0.0,1,4
+492,treino,B,United States (Hawaii),Washed / Wet,83.08,0.0,0,0
+494,treino,B,Colombia,,83.08,0.0,1,3
+495,treino,B,Indonesia,,83.08,0.0,0,0
+496,treino,A,Guatemala,,83.08,0.0,0,1
+497,treino,B,Brazil,Natural / Dry,83.0,0.0,0,4
+498,treino,C,Brazil,Natural / Dry,83.0,3.0,0,5
+499,treino,C,Brazil,Natural / Dry,83.0,2.0,0,3
+500,treino,B,Uganda,Washed / Wet,83.0,0.0,0,6
+501,treino,C,Uganda,Natural / Dry,83.0,5.0,0,8
+502,treino,B,Colombia,,83.0,0.0,0,4
+503,treino,A,Vietnam,Other,83.0,0.0,0,0
+504,treino,B,Guatemala,Washed / Wet,83.0,0.0,0,3
+505,treino,B,Guatemala,Washed / Wet,83.0,0.0,0,2
+506,treino,B,Guatemala,Washed / Wet,83.0,0.0,0,2
+507,treino,B,Brazil,Natural / Dry,83.0,0.0,0,0
+508,treino,B,Taiwan,Washed / Wet,83.0,0.0,0,0
+509,treino,B,Uganda,Washed / Wet,83.0,0.0,0,0
+510,treino,A,United States (Puerto Rico),Washed / Wet,83.0,0.0,0,0
+511,treino,B,Guatemala,Washed / Wet,83.0,0.0,1,0
+512,treino,B,Costa Rica,Washed / Wet,83.0,0.0,0,3
+513,treino,B,Brazil,Semi-washed / Semi-pulped,83.0,0.0,0,4
+515,treino,B,Colombia,Washed / Wet,83.0,0.0,0,0
+516,treino,B,Colombia,Natural / Dry,83.0,0.0,0,1
+517,treino,B,Colombia,Natural / Dry,83.0,0.0,0,2
+519,treino,B,Mexico,Washed / Wet,83.0,0.0,0,20
+520,treino,A,Mexico,Semi-washed / Semi-pulped,83.0,0.0,0,7
+522,treino,B,Colombia,Natural / Dry,83.0,0.0,1,4
+523,treino,A,Colombia,Washed / Wet,83.0,0.0,0,4
+524,treino,B,Colombia,Washed / Wet,83.0,0.0,0,0
+525,treino,B,Guatemala,Washed / Wet,83.0,0.0,0,2
+527,treino,B,Thailand,,83.0,0.0,0,0
+529,treino,A,United States (Hawaii),,83.0,0.0,0,0
+530,treino,B,United States (Hawaii),,83.0,0.0,0,1
+531,treino,B,Colombia,,83.0,0.0,0,2
+532,treino,A,Nicaragua,,83.0,0.0,0,0
+533,treino,B,Thailand,,83.0,0.0,0,0
+534,treino,B,Brazil,Natural / Dry,82.92,0.0,0,0
+537,treino,B,Taiwan,Natural / Dry,82.92,0.0,31,0
+538,treino,B,Ethiopia,Washed / Wet,82.92,0.0,1,20
+539,treino,B,Taiwan,Natural / Dry,82.92,0.0,0,9
+540,treino,B,Philippines,Washed / Wet,82.92,0.0,0,1
+541,treino,B,Philippines,Washed / Wet,82.92,0.0,0,0
+542,treino,B,Mexico,Natural / Dry,82.92,0.0,0,3
+543,treino,B,Mexico,Washed / Wet,82.92,0.0,2,8
+544,treino,B,Brazil,Semi-washed / Semi-pulped,82.92,0.0,0,16
+545,treino,B,Uganda,Washed / Wet,82.92,0.0,0,0
+546,treino,B,Uganda,Washed / Wet,82.92,0.0,0,4
+547,treino,B,Guatemala,Washed / Wet,82.92,0.0,0,1
+548,treino,B,Guatemala,Natural / Dry,82.92,0.0,0,2
+549,treino,B,Guatemala,Washed / Wet,82.92,0.0,0,4
+551,treino,B,Colombia,Natural / Dry,82.92,0.0,0,0
+552,treino,B,Guatemala,Washed / Wet,82.92,0.0,0,2
+553,treino,B,Colombia,Washed / Wet,82.92,0.0,3,5
+554,treino,B,Mexico,Natural / Dry,82.92,0.0,0,4
+555,treino,B,Vietnam,Natural / Dry,82.92,0.0,0,17
+557,treino,B,United States (Hawaii),Washed / Wet,82.92,0.0,0,0
+559,treino,B,Thailand,,82.92,0.0,0,0
+561,treino,C,Guatemala,Washed / Wet,82.83,1.0,1,2
+562,treino,C,Brazil,Pulped natural / honey,82.83,2.0,0,2
+564,treino,A,Rwanda,Washed / Wet,82.83,0.0,0,0
+565,treino,B,Vietnam,Other,82.83,0.0,11,0
+566,treino,B,Guatemala,Washed / Wet,82.83,0.0,0,2
+567,treino,B,Brazil,Natural / Dry,82.83,0.0,2,6
+568,treino,B,Colombia,Washed / Wet,82.83,0.0,0,1
+569,treino,B,United States,Other,82.83,0.0,0,9
+570,treino,B,Guatemala,Washed / Wet,82.83,0.0,0,4
+571,treino,B,Colombia,Natural / Dry,82.83,0.0,4,4
+574,treino,B,Mexico,Washed / Wet,82.83,0.0,2,10
+576,treino,B,Guatemala,Washed / Wet,82.83,0.0,0,10
+578,treino,B,El Salvador,,82.83,0.0,1,3
+579,treino,C,Guatemala,Washed / Wet,82.75,1.0,0,3
+580,treino,B,Guatemala,Washed / Wet,82.75,0.0,0,8
+581,treino,B,Guatemala,Washed / Wet,82.75,0.0,0,4
+582,treino,B,Guatemala,Washed / Wet,82.75,0.0,0,1
+583,treino,B,Guatemala,Washed / Wet,82.75,0.0,0,1
+585,treino,B,Guatemala,Washed / Wet,82.75,0.0,0,0
+586,treino,A,Taiwan,Natural / Dry,82.75,0.0,0,0
+588,treino,B,Costa Rica,Washed / Wet,82.75,0.0,0,1
+590,treino,C,Brazil,Pulped natural / honey,82.75,2.0,0,1
+591,treino,B,China,Natural / Dry,82.75,0.0,0,0
+592,treino,B,China,Washed / Wet,82.75,0.0,0,2
+594,treino,B,Malawi,Washed / Wet,82.75,0.0,0,0
+595,treino,B,Guatemala,Washed / Wet,82.75,0.0,0,2
+596,treino,B,Colombia,Washed / Wet,82.75,0.0,0,0
+597,treino,B,United States (Hawaii),Natural / Dry,82.75,0.0,6,0
+598,treino,A,United States (Hawaii),Natural / Dry,82.75,0.0,0,0
+599,treino,B,Colombia,Washed / Wet,82.75,0.0,0,2
+600,treino,B,Mexico,Washed / Wet,82.75,0.0,0,6
+601,treino,B,Mexico,Washed / Wet,82.75,0.0,0,0
+602,treino,A,Mexico,Natural / Dry,82.75,0.0,1,4
+603,treino,B,Colombia,Washed / Wet,82.75,0.0,0,0
+605,treino,A,United States (Hawaii),Washed / Wet,82.75,0.0,0,0
+606,treino,B,Panama,Washed / Wet,82.75,0.0,0,4
+607,treino,B,United States (Hawaii),,82.75,0.0,0,2
+608,treino,B,Brazil,Natural / Dry,82.67,0.0,0,4
+609,treino,C,Brazil,Natural / Dry,82.67,2.0,0,3
+610,treino,B,Laos,Washed / Wet,82.67,0.0,0,0
+612,treino,C,Mexico,,82.67,2.0,0,3
+613,treino,B,Colombia,Washed / Wet,82.67,0.0,1,9
+614,treino,B,Brazil,Natural / Dry,82.67,0.0,0,0
+616,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.67,0.0,0,0
+617,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.67,0.0,0,4
+618,treino,B,Taiwan,Washed / Wet,82.67,0.0,0,0
+619,treino,B,Mexico,Natural / Dry,82.67,0.0,0,0
+620,treino,B,Uganda,Washed / Wet,82.67,0.0,0,0
+621,treino,B,Taiwan,Washed / Wet,82.67,0.0,0,0
+623,treino,B,Colombia,Washed / Wet,82.67,0.0,0,3
+624,treino,B,El Salvador,Washed / Wet,82.67,0.0,0,17
+625,treino,B,Guatemala,Washed / Wet,82.67,0.0,0,0
+626,treino,B,Thailand,Washed / Wet,82.67,0.0,0,0
+628,treino,B,Mexico,Washed / Wet,82.67,0.0,0,0
+629,treino,B,Colombia,,82.67,0.0,0,0
+630,treino,A,United States (Hawaii),,82.67,0.0,2,0
+631,treino,B,Mexico,,82.67,0.0,0,1
+632,treino,B,Colombia,,82.67,0.0,0,3
+634,treino,C,Guatemala,Washed / Wet,82.58,1.0,0,2
+635,treino,C,Taiwan,Pulped natural / honey,82.58,5.0,0,0
+636,treino,B,Brazil,Pulped natural / honey,82.58,0.0,0,7
+637,treino,B,Taiwan,,82.58,0.0,0,0
+639,treino,B,Indonesia,Semi-washed / Semi-pulped,82.58,0.0,0,6
+640,treino,B,Thailand,Washed / Wet,82.58,0.0,0,0
+643,treino,B,Uganda,Natural / Dry,82.58,0.0,0,0
+644,treino,B,Costa Rica,Washed / Wet,82.58,0.0,0,3
+645,treino,B,Mexico,Washed / Wet,82.58,0.0,0,11
+646,treino,B,Guatemala,Natural / Dry,82.58,0.0,0,4
+647,treino,B,Colombia,Washed / Wet,82.58,0.0,0,3
+648,treino,B,Colombia,Washed / Wet,82.58,0.0,0,3
+649,treino,B,Colombia,Washed / Wet,82.58,0.0,0,0
+650,treino,B,Mexico,Washed / Wet,82.58,0.0,0,6
+651,treino,B,Mexico,Washed / Wet,82.58,0.0,0,0
+653,treino,B,Brazil,,82.58,0.0,0,4
+654,treino,B,Brazil,Natural / Dry,82.5,0.0,0,4
+656,treino,B,Honduras,Washed / Wet,82.5,0.0,0,4
+657,treino,C,Guatemala,Washed / Wet,82.5,2.0,0,2
+658,treino,B,Thailand,Washed / Wet,82.5,0.0,0,0
+660,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.5,0.0,0,1
+661,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.5,0.0,0,3
+662,treino,B,Mexico,Washed / Wet,82.5,0.0,0,1
+663,treino,B,Brazil,Semi-washed / Semi-pulped,82.5,0.0,0,0
+664,treino,B,Guatemala,Washed / Wet,82.5,0.0,0,4
+665,treino,B,Colombia,Washed / Wet,82.5,0.0,0,1
+666,treino,B,Guatemala,Washed / Wet,82.5,0.0,0,0
+667,treino,B,Mexico,Washed / Wet,82.5,0.0,0,10
+668,treino,B,Mexico,Washed / Wet,82.5,0.0,0,5
+669,treino,B,Mexico,Semi-washed / Semi-pulped,82.5,0.0,0,2
+670,treino,B,Guatemala,Natural / Dry,82.5,0.0,0,5
+671,treino,B,Brazil,Semi-washed / Semi-pulped,82.5,0.0,0,4
+673,treino,B,United States (Hawaii),Washed / Wet,82.5,0.0,2,3
+674,treino,A,Guatemala,,82.5,0.0,1,14
+675,treino,C,Honduras,Washed / Wet,82.42,1.0,0,6
+676,treino,C,Guatemala,Washed / Wet,82.42,1.0,0,2
+677,treino,B,Guatemala,Washed / Wet,82.42,0.0,0,0
+678,treino,B,Guatemala,Washed / Wet,82.42,0.0,0,0
+679,treino,C,Guatemala,Washed / Wet,82.42,2.0,0,3
+681,treino,B,China,Washed / Wet,82.42,0.0,0,0
+683,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.42,0.0,0,7
+684,treino,B,Brazil,Natural / Dry,82.42,0.0,0,0
+685,treino,B,Guatemala,Washed / Wet,82.42,0.0,0,0
+686,treino,B,Mexico,Washed / Wet,82.42,0.0,0,0
+687,treino,B,Brazil,Semi-washed / Semi-pulped,82.42,0.0,0,1
+688,treino,B,Peru,Washed / Wet,82.42,0.0,0,3
+689,treino,B,Brazil,Natural / Dry,82.42,0.0,0,0
+690,treino,B,Mexico,Washed / Wet,82.42,0.0,0,0
+691,treino,B,Honduras,Washed / Wet,82.42,0.0,0,2
+693,treino,B,Mexico,Washed / Wet,82.42,0.0,0,5
+694,treino,B,Mexico,Semi-washed / Semi-pulped,82.42,0.0,0,2
+695,treino,B,Mexico,Washed / Wet,82.42,0.0,0,9
+696,treino,B,Mexico,Washed / Wet,82.42,0.0,0,1
+697,treino,B,Mexico,Washed / Wet,82.42,0.0,0,0
+698,treino,B,Mexico,Washed / Wet,82.42,0.0,0,6
+700,treino,B,Mexico,Washed / Wet,82.42,0.0,0,4
+701,treino,B,Mexico,Washed / Wet,82.42,0.0,0,0
+702,treino,B,Colombia,Natural / Dry,82.42,0.0,0,2
+703,treino,B,Brazil,Natural / Dry,82.42,0.0,0,2
+704,treino,B,Colombia,Washed / Wet,82.42,0.0,0,2
+705,treino,B,Colombia,,82.42,0.0,0,1
+707,treino,C,Brazil,Natural / Dry,82.33,3.0,0,11
+708,treino,C,Brazil,Natural / Dry,82.33,4.0,0,14
+709,treino,C,Brazil,Natural / Dry,82.33,2.0,0,3
+710,treino,C,Costa Rica,Washed / Wet,82.33,1.0,6,3
+711,treino,C,Costa Rica,Washed / Wet,82.33,2.0,0,0
+712,treino,C,China,Pulped natural / honey,82.33,6.0,0,2
+713,treino,A,Brazil,Natural / Dry,82.33,0.0,0,0
+715,treino,B,Guatemala,Washed / Wet,82.33,0.0,0,6
+716,treino,B,Malawi,Washed / Wet,82.33,0.0,0,0
+717,treino,A,Brazil,Natural / Dry,82.33,0.0,0,0
+718,treino,B,Guatemala,Washed / Wet,82.33,0.0,0,3
+719,treino,B,Mexico,Washed / Wet,82.33,0.0,0,0
+720,treino,B,Colombia,Washed / Wet,82.33,0.0,0,2
+721,treino,B,Taiwan,Semi-washed / Semi-pulped,82.33,0.0,0,0
+722,treino,B,Taiwan,Washed / Wet,82.33,0.0,0,0
+723,treino,B,Guatemala,Washed / Wet,82.33,0.0,2,1
+724,treino,B,Colombia,Washed / Wet,82.33,0.0,0,1
+726,treino,A,Costa Rica,Washed / Wet,82.33,0.0,0,14
+727,treino,B,Guatemala,Washed / Wet,82.33,0.0,0,3
+728,treino,B,Mexico,Natural / Dry,82.33,0.0,1,8
+729,treino,B,Mexico,Washed / Wet,82.33,0.0,0,9
+730,treino,B,Guatemala,Washed / Wet,82.33,0.0,2,5
+731,treino,B,Brazil,Natural / Dry,82.33,0.0,0,2
+732,treino,B,Mexico,Washed / Wet,82.33,0.0,0,0
+733,treino,B,Brazil,Washed / Wet,82.33,0.0,0,2
+734,treino,B,Colombia,Natural / Dry,82.33,0.0,0,0
+735,treino,C,Brazil,Washed / Wet,82.25,6.0,2,10
+736,treino,B,Taiwan,,82.25,0.0,0,0
+737,treino,C,Guatemala,Washed / Wet,82.25,2.0,0,2
+738,treino,B,Brazil,Natural / Dry,82.25,0.0,0,9
+740,treino,B,Honduras,Washed / Wet,82.25,0.0,0,2
+741,treino,B,Malawi,Washed / Wet,82.25,0.0,0,0
+742,treino,B,Brazil,Natural / Dry,82.25,0.0,0,0
+743,treino,B,Taiwan,Washed / Wet,82.25,0.0,0,0
+744,treino,B,Mexico,Washed / Wet,82.25,0.0,0,4
+745,treino,B,United States (Hawaii),Natural / Dry,82.25,0.0,0,1
+746,treino,B,Mexico,Washed / Wet,82.25,0.0,3,8
+747,treino,B,Guatemala,Washed / Wet,82.25,0.0,0,2
+748,treino,B,Mexico,Washed / Wet,82.25,0.0,0,3
+749,treino,B,Mexico,Washed / Wet,82.25,0.0,0,13
+750,treino,B,El Salvador,Washed / Wet,82.25,0.0,2,5
+751,treino,B,Mexico,Washed / Wet,82.25,0.0,0,0
+752,treino,B,Mexico,Washed / Wet,82.25,0.0,0,3
+753,treino,B,Colombia,Washed / Wet,82.25,0.0,0,1
+755,treino,B,Brazil,Natural / Dry,82.25,0.0,0,1
+757,treino,C,Brazil,Natural / Dry,82.17,1.0,0,5
+759,treino,B,Nicaragua,,82.17,0.0,0,1
+760,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.17,0.0,1,6
+761,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.17,0.0,0,1
+762,treino,B,Brazil,Natural / Dry,82.17,0.0,0,1
+763,treino,B,Thailand,Washed / Wet,82.17,0.0,0,0
+764,treino,B,Honduras,Washed / Wet,82.17,0.0,0,2
+765,treino,B,Guatemala,Washed / Wet,82.17,0.0,0,4
+768,treino,B,Mexico,Washed / Wet,82.17,0.0,0,0
+769,treino,B,Mexico,Washed / Wet,82.17,0.0,1,1
+770,treino,B,Taiwan,Other,82.17,0.0,0,0
+771,treino,B,Taiwan,Washed / Wet,82.17,0.0,0,0
+772,treino,B,Colombia,Washed / Wet,82.17,0.0,0,1
+773,treino,B,Mexico,Washed / Wet,82.17,0.0,1,9
+774,treino,B,Guatemala,Washed / Wet,82.17,0.0,0,2
+775,treino,B,Mexico,Washed / Wet,82.17,0.0,0,4
+776,treino,B,Mexico,Washed / Wet,82.17,0.0,0,1
+777,treino,B,Colombia,,82.17,0.0,0,0
+779,treino,C,Colombia,Washed / Wet,82.08,7.0,0,6
+780,treino,C,Brazil,Natural / Dry,82.08,1.0,0,3
+781,treino,B,Brazil,Natural / Dry,82.08,0.0,0,1
+783,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.08,0.0,0,5
+784,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.08,0.0,0,3
+785,treino,B,Colombia,Washed / Wet,82.08,0.0,1,0
+786,treino,B,Costa Rica,Washed / Wet,82.08,0.0,0,2
+787,treino,B,United States (Hawaii),Natural / Dry,82.08,0.0,0,0
+788,treino,B,Mexico,Washed / Wet,82.08,0.0,0,7
+790,treino,B,Mexico,Washed / Wet,82.08,0.0,0,11
+791,treino,B,Vietnam,Natural / Dry,82.08,0.0,0,2
+792,treino,B,Mexico,Washed / Wet,82.08,0.0,0,1
+793,treino,B,United States (Hawaii),Washed / Wet,82.08,0.0,0,2
+794,treino,B,Colombia,,82.08,0.0,1,5
+797,treino,C,Brazil,Natural / Dry,82.0,2.0,0,3
+798,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.0,0.0,0,20
+800,treino,B,"Tanzania, United Republic Of",Washed / Wet,82.0,0.0,0,3
+801,treino,B,Malawi,Washed / Wet,82.0,0.0,0,1
+802,treino,B,Taiwan,Washed / Wet,82.0,0.0,0,0
+803,treino,B,Thailand,Washed / Wet,82.0,0.0,0,0
+804,treino,B,Costa Rica,Washed / Wet,82.0,0.0,0,4
+805,treino,B,Honduras,Washed / Wet,82.0,0.0,0,5
+807,treino,B,Taiwan,Washed / Wet,82.0,0.0,0,0
+808,treino,B,Brazil,Natural / Dry,82.0,0.0,0,0
+810,treino,B,Brazil,Natural / Dry,82.0,0.0,0,1
+811,treino,B,Brazil,Semi-washed / Semi-pulped,82.0,0.0,0,1
+812,treino,B,Guatemala,Natural / Dry,82.0,0.0,0,3
+813,treino,B,Brazil,Semi-washed / Semi-pulped,82.0,0.0,0,2
+816,treino,B,Guatemala,Washed / Wet,81.92,0.0,0,1
+817,treino,C,Guatemala,Washed / Wet,81.92,2.0,0,0
+819,treino,B,Brazil,Natural / Dry,81.92,0.0,0,4
+821,treino,B,Guatemala,Washed / Wet,81.92,0.0,0,7
+823,treino,B,Nicaragua,Washed / Wet,81.92,0.0,3,4
+824,treino,B,Zambia,Washed / Wet,81.92,0.0,1,3
+825,treino,B,Honduras,Washed / Wet,81.92,0.0,0,0
+826,treino,B,Taiwan,Other,81.92,0.0,0,0
+827,treino,B,Mexico,Washed / Wet,81.92,0.0,0,6
+828,treino,B,Mexico,Semi-washed / Semi-pulped,81.92,0.0,2,7
+829,treino,B,Mexico,Washed / Wet,81.92,0.0,2,8
+831,treino,B,Mexico,Washed / Wet,81.92,0.0,0,0
+832,treino,B,Brazil,Natural / Dry,81.92,0.0,0,3
+833,treino,B,Colombia,,81.92,0.0,0,1
+834,treino,B,Guatemala,Washed / Wet,81.83,0.0,1,1
+836,treino,C,Brazil,Natural / Dry,81.83,1.0,0,3
+838,treino,B,Guatemala,Washed / Wet,81.83,0.0,2,6
+839,treino,B,Brazil,Natural / Dry,81.83,0.0,0,1
+840,treino,B,Brazil,Natural / Dry,81.83,0.0,0,0
+841,treino,B,Myanmar,Washed / Wet,81.83,0.0,0,2
+842,treino,B,Mexico,Washed / Wet,81.83,0.0,0,7
+843,treino,B,Honduras,Washed / Wet,81.83,0.0,0,1
+845,treino,B,Taiwan,Washed / Wet,81.83,0.0,0,0
+846,treino,B,Indonesia,Other,81.83,0.0,2,6
+847,treino,B,Malawi,Washed / Wet,81.83,0.0,0,0
+848,treino,B,Brazil,Natural / Dry,81.83,0.0,0,0
+849,treino,B,Honduras,Natural / Dry,81.83,0.0,0,4
+850,treino,B,Mexico,Washed / Wet,81.83,0.0,0,0
+852,treino,A,United States (Hawaii),Natural / Dry,81.83,0.0,1,1
+853,treino,A,Brazil,Semi-washed / Semi-pulped,81.83,0.0,0,0
+854,treino,B,Guatemala,Washed / Wet,81.83,0.0,0,1
+855,treino,B,Mexico,Washed / Wet,81.83,0.0,0,2
+856,treino,B,Mexico,Semi-washed / Semi-pulped,81.83,0.0,0,10
+857,treino,B,Brazil,,81.83,0.0,0,2
+858,treino,B,Colombia,,81.83,0.0,0,0
+859,treino,A,United States (Hawaii),,81.83,0.0,3,12
+860,treino,C,Guatemala,Washed / Wet,81.75,1.0,0,1
+861,treino,B,Vietnam,Washed / Wet,81.75,0.0,0,0
+862,treino,B,"Tanzania, United Republic Of",Washed / Wet,81.75,0.0,0,4
+863,treino,B,Brazil,Natural / Dry,81.75,0.0,0,1
+864,treino,B,Mexico,Washed / Wet,81.75,0.0,2,9
+865,treino,B,Mexico,Washed / Wet,81.75,0.0,0,23
+866,treino,B,Mexico,Washed / Wet,81.75,0.0,0,1
+867,treino,D,Mexico,Washed / Wet,81.75,0.0,10,14
+868,treino,B,Mexico,Washed / Wet,81.75,0.0,0,1
+869,treino,B,Colombia,Washed / Wet,81.75,0.0,0,1
+871,treino,B,Brazil,Natural / Dry,81.67,0.0,0,5
+872,treino,B,Guatemala,Washed / Wet,81.67,0.0,0,1
+873,treino,C,Guatemala,Washed / Wet,81.67,1.0,0,3
+874,treino,B,Honduras,Washed / Wet,81.67,0.0,0,2
+875,treino,B,"Tanzania, United Republic Of",,81.67,0.0,0,1
+876,treino,B,Nicaragua,,81.67,0.0,0,1
+878,treino,B,Brazil,Natural / Dry,81.67,0.0,0,0
+879,treino,B,"Tanzania, United Republic Of",Washed / Wet,81.67,0.0,0,0
+881,treino,B,Brazil,Washed / Wet,81.67,0.0,0,2
+882,treino,B,Indonesia,Semi-washed / Semi-pulped,81.67,0.0,0,0
+883,treino,B,Honduras,Natural / Dry,81.67,0.0,0,5
+884,treino,B,Costa Rica,Washed / Wet,81.67,0.0,0,3
+885,treino,B,Mexico,Washed / Wet,81.67,0.0,0,4
+886,treino,B,Taiwan,Semi-washed / Semi-pulped,81.67,0.0,0,0
+887,treino,B,Taiwan,Washed / Wet,81.67,0.0,0,0
+888,treino,B,Mexico,Washed / Wet,81.67,0.0,0,6
+889,treino,B,Guatemala,Washed / Wet,81.67,0.0,0,4
+890,treino,B,Mexico,Washed / Wet,81.67,0.0,1,13
+891,treino,B,Mexico,Washed / Wet,81.67,0.0,0,4
+892,treino,B,Mexico,Washed / Wet,81.67,0.0,0,2
+894,treino,B,Mexico,Semi-washed / Semi-pulped,81.67,0.0,0,4
+895,treino,B,United States (Hawaii),Washed / Wet,81.67,0.0,1,1
+896,treino,C,Honduras,Washed / Wet,81.58,1.0,0,3
+897,treino,B,Guatemala,Washed / Wet,81.58,0.0,0,0
+898,treino,B,Taiwan,Washed / Wet,81.58,0.0,0,0
+899,treino,B,Costa Rica,Washed / Wet,81.58,0.0,0,1
+901,treino,B,Malawi,Washed / Wet,81.58,0.0,0,0
+902,treino,B,Taiwan,Semi-washed / Semi-pulped,81.58,0.0,0,0
+903,treino,B,Brazil,Washed / Wet,81.58,0.0,0,3
+904,treino,B,Guatemala,Washed / Wet,81.58,0.0,0,1
+905,treino,B,Mexico,Washed / Wet,81.58,0.0,0,9
+906,treino,B,Mexico,Natural / Dry,81.58,0.0,0,0
+907,treino,B,Mexico,Natural / Dry,81.58,0.0,0,2
+909,treino,B,Thailand,,81.58,0.0,0,0
+910,treino,B,Costa Rica,,81.58,0.0,0,1
+911,treino,B,Guatemala,Washed / Wet,81.5,0.0,0,0
+912,treino,B,Nicaragua,Other,81.5,0.0,0,3
+913,treino,B,Honduras,Washed / Wet,81.5,0.0,0,5
+914,treino,B,Guatemala,,81.5,0.0,0,0
+915,treino,B,Taiwan,Natural / Dry,81.5,0.0,0,2
+916,treino,B,Myanmar,Washed / Wet,81.5,0.0,0,4
+917,treino,B,Costa Rica,Washed / Wet,81.5,0.0,1,2
+918,treino,B,Malawi,Washed / Wet,81.5,0.0,0,0
+919,treino,B,Guatemala,Washed / Wet,81.5,0.0,0,0
+920,treino,B,Taiwan,Washed / Wet,81.5,0.0,0,0
+921,treino,A,Brazil,Semi-washed / Semi-pulped,81.5,0.0,1,1
+922,treino,B,Haiti,Washed / Wet,81.5,0.0,0,0
+923,treino,B,Taiwan,Other,81.5,0.0,0,0
+926,treino,B,Mexico,Washed / Wet,81.5,0.0,0,10
+927,treino,B,Mexico,Semi-washed / Semi-pulped,81.5,0.0,0,6
+928,treino,B,Mexico,Washed / Wet,81.5,0.0,0,5
+929,treino,B,Mexico,Natural / Dry,81.5,0.0,0,3
+930,treino,B,Indonesia,Washed / Wet,81.5,0.0,0,0
+931,treino,B,Brazil,Semi-washed / Semi-pulped,81.5,0.0,0,2
+932,treino,B,Guatemala,Washed / Wet,81.5,0.0,0,1
+934,treino,B,United States (Hawaii),,81.5,0.0,0,17
+935,treino,C,Mexico,Washed / Wet,81.42,5.0,1,17
+936,treino,B,Guatemala,Washed / Wet,81.42,0.0,0,0
+937,treino,B,Brazil,Natural / Dry,81.42,0.0,0,2
+938,treino,B,Honduras,Washed / Wet,81.42,0.0,0,1
+939,treino,B,Taiwan,Washed / Wet,81.42,0.0,0,0
+940,treino,B,Malawi,Washed / Wet,81.42,0.0,0,0
+941,treino,B,Brazil,Natural / Dry,81.42,0.0,0,0
+942,treino,B,Guatemala,Washed / Wet,81.42,0.0,0,6
+943,treino,B,Mexico,Washed / Wet,81.42,0.0,1,1
+944,treino,B,Peru,Washed / Wet,81.42,0.0,1,5
+945,treino,B,Guatemala,Washed / Wet,81.42,0.0,0,4
+946,treino,B,Mexico,Washed / Wet,81.42,0.0,1,8
+947,treino,B,Mexico,Washed / Wet,81.42,0.0,0,1
+948,treino,B,Colombia,Natural / Dry,81.42,0.0,0,0
+949,treino,B,Colombia,,81.42,0.0,0,2
+950,treino,B,United States (Hawaii),,81.42,0.0,0,10
+953,treino,C,Mexico,,81.33,2.0,0,0
+954,treino,B,Brazil,Natural / Dry,81.33,0.0,0,14
+955,treino,B,Honduras,Washed / Wet,81.33,0.0,0,4
+956,treino,B,Brazil,Other,81.33,0.0,0,6
+957,treino,B,Philippines,Washed / Wet,81.33,0.0,0,3
+958,treino,B,Malawi,Washed / Wet,81.33,0.0,0,1
+959,treino,B,Honduras,Washed / Wet,81.33,0.0,0,3
+961,treino,B,Mexico,Washed / Wet,81.33,0.0,0,4
+962,treino,B,Brazil,Natural / Dry,81.33,0.0,0,0
+963,treino,B,Taiwan,Natural / Dry,81.25,0.0,0,0
+964,treino,B,Brazil,Natural / Dry,81.25,0.0,0,1
+965,treino,B,Nicaragua,Washed / Wet,81.25,0.0,0,4
+966,treino,B,Honduras,Washed / Wet,81.25,0.0,0,1
+967,treino,B,Guatemala,Washed / Wet,81.25,0.0,0,2
+968,treino,B,"Tanzania, United Republic Of",Washed / Wet,81.25,0.0,0,5
+969,treino,B,Taiwan,Semi-washed / Semi-pulped,81.25,0.0,0,0
+970,treino,B,Guatemala,Washed / Wet,81.25,0.0,0,4
+972,treino,B,Nicaragua,Washed / Wet,81.17,0.0,0,7
+974,treino,B,Mexico,Washed / Wet,81.17,0.0,0,10
+976,treino,B,Honduras,Natural / Dry,81.17,0.0,0,1
+978,treino,B,Philippines,Natural / Dry,81.17,0.0,0,4
+979,treino,B,"Tanzania, United Republic Of",Washed / Wet,81.17,0.0,0,2
+980,treino,B,Malawi,Washed / Wet,81.17,0.0,0,12
+981,treino,B,Costa Rica,Washed / Wet,81.17,0.0,0,3
+984,treino,B,Guatemala,Washed / Wet,81.17,0.0,0,4
+985,treino,B,Brazil,Natural / Dry,81.17,0.0,0,1
+986,treino,A,United States (Hawaii),,81.17,0.0,3,0
+987,treino,B,Ethiopia,Natural / Dry,81.08,0.0,0,1
+989,treino,B,Nicaragua,Washed / Wet,81.08,0.0,0,1
+990,treino,B,United States,Natural / Dry,81.08,0.0,0,0
+991,treino,B,"Tanzania, United Republic Of",Washed / Wet,81.08,0.0,0,2
+992,treino,B,Costa Rica,Washed / Wet,81.08,0.0,0,0
+993,treino,A,United States (Puerto Rico),Washed / Wet,81.08,0.0,0,0
+994,treino,D,Mexico,Washed / Wet,81.08,0.0,5,16
+995,treino,B,Mexico,Washed / Wet,81.08,0.0,0,2
+996,treino,B,Mexico,Washed / Wet,81.08,0.0,0,5
+997,treino,B,Mexico,Washed / Wet,81.08,0.0,0,1
+998,treino,B,United States (Hawaii),Washed / Wet,81.08,0.0,0,0
+1002,treino,B,Guatemala,Washed / Wet,81.0,0.0,0,8
+1004,treino,B,Guatemala,Washed / Wet,81.0,0.0,0,1
+1005,treino,B,Taiwan,Washed / Wet,81.0,0.0,0,0
+1006,treino,B,Honduras,Natural / Dry,81.0,0.0,0,1
+1008,treino,B,"Tanzania, United Republic Of",Washed / Wet,81.0,0.0,0,5
+1009,treino,B,Uganda,Natural / Dry,81.0,0.0,0,3
+1010,treino,B,Taiwan,Semi-washed / Semi-pulped,81.0,0.0,0,0
+1011,treino,B,Thailand,Washed / Wet,81.0,0.0,0,3
+1012,treino,B,Mexico,Washed / Wet,81.0,0.0,0,12
+1013,treino,B,Mexico,Washed / Wet,81.0,0.0,0,8
+1014,treino,B,Taiwan,Washed / Wet,80.92,0.0,0,0
+1015,treino,B,Guatemala,Washed / Wet,80.92,0.0,0,2
+1016,treino,B,Kenya,Washed / Wet,80.92,0.0,0,3
+1017,treino,B,Mexico,Washed / Wet,80.92,0.0,0,11
+1018,treino,B,Myanmar,Other,80.92,0.0,0,5
+1019,treino,D,United States (Hawaii),Natural / Dry,80.92,0.0,2,5
+1020,treino,B,"Tanzania, United Republic Of",Washed / Wet,80.92,0.0,0,0
+1021,treino,B,Brazil,Natural / Dry,80.92,0.0,0,8
+1022,treino,B,Taiwan,Washed / Wet,80.92,0.0,0,0
+1023,treino,B,Brazil,Natural / Dry,80.92,0.0,0,0
+1024,treino,B,Nicaragua,Washed / Wet,80.92,0.0,1,3
+1025,treino,D,Guatemala,Washed / Wet,80.92,0.0,2,5
+1026,treino,B,Taiwan,Washed / Wet,80.92,0.0,0,0
+1027,treino,B,Taiwan,Other,80.92,0.0,0,0
+1028,treino,B,Taiwan,Washed / Wet,80.92,0.0,0,0
+1029,treino,B,Mexico,Washed / Wet,80.92,0.0,0,12
+1030,treino,B,Thailand,,80.92,0.0,0,0
+1031,treino,B,Laos,Washed / Wet,80.83,0.0,0,0
+1032,treino,B,Guatemala,Washed / Wet,80.83,0.0,0,1
+1033,treino,B,Mexico,Semi-washed / Semi-pulped,80.83,0.0,0,7
+1034,treino,B,Mexico,Washed / Wet,80.83,0.0,0,3
+1035,treino,B,Mexico,Washed / Wet,80.83,0.0,0,1
+1036,treino,B,United States (Hawaii),Washed / Wet,80.83,0.0,2,0
+1037,treino,B,Colombia,,80.83,0.0,0,1
+1040,treino,B,Guatemala,Washed / Wet,80.75,0.0,0,1
+1041,treino,B,Nicaragua,Washed / Wet,80.75,0.0,0,5
+1043,treino,D,Panama,Other,80.75,0.0,1,4
+1044,treino,B,Honduras,Washed / Wet,80.75,0.0,0,2
+1045,treino,B,Honduras,Natural / Dry,80.75,0.0,0,1
+1046,treino,B,Costa Rica,Washed / Wet,80.75,0.0,0,0
+1047,treino,B,Mexico,Washed / Wet,80.75,0.0,0,2
+1048,treino,B,Haiti,Washed / Wet,80.75,0.0,0,0
+1049,treino,B,United States (Hawaii),Natural / Dry,80.75,0.0,0,6
+1050,treino,B,Taiwan,Other,80.67,0.0,0,1
+1052,treino,B,Guatemala,Washed / Wet,80.67,0.0,0,0
+1053,treino,A,Costa Rica,Washed / Wet,80.67,0.0,0,4
+1054,treino,B,Malawi,Washed / Wet,80.67,0.0,0,1
+1056,treino,A,Colombia,Natural / Dry,80.67,0.0,0,1
+1057,treino,B,Guatemala,Washed / Wet,80.67,0.0,0,5
+1058,treino,B,Guatemala,Washed / Wet,80.67,0.0,0,2
+1059,treino,B,Guatemala,Washed / Wet,80.67,0.0,0,3
+1062,treino,B,Nicaragua,,80.58,1.0,0,0
+1063,treino,B,"Tanzania, United Republic Of",Washed / Wet,80.58,0.0,0,1
+1064,treino,B,Brazil,Semi-washed / Semi-pulped,80.58,0.0,0,3
+1065,treino,B,Honduras,Washed / Wet,80.58,0.0,0,5
+1066,treino,B,Guatemala,Natural / Dry,80.58,0.0,0,5
+1067,treino,A,United States (Hawaii),,80.58,0.0,0,0
+1069,treino,B,Taiwan,Natural / Dry,80.5,0.0,0,0
+1070,treino,B,Guatemala,Washed / Wet,80.5,0.0,0,4
+1071,treino,B,Honduras,Washed / Wet,80.5,0.0,0,5
+1075,treino,B,Guatemala,Washed / Wet,80.5,0.0,0,3
+1076,treino,B,Brazil,Semi-washed / Semi-pulped,80.5,0.0,0,10
+1077,treino,B,United States (Hawaii),Natural / Dry,80.5,0.0,1,0
+1078,treino,B,Guatemala,Washed / Wet,80.5,0.0,1,1
+1079,treino,B,Mexico,Washed / Wet,80.5,0.0,0,1
+1080,treino,B,Honduras,,80.42,0.0,0,0
+1081,treino,B,Taiwan,Washed / Wet,80.42,0.0,0,0
+1082,treino,B,El Salvador,Washed / Wet,80.42,0.0,0,1
+1083,treino,D,China,Washed / Wet,80.42,0.0,0,14
+1084,treino,B,Taiwan,Washed / Wet,80.42,0.0,0,0
+1086,treino,D,Mexico,Washed / Wet,80.42,0.0,4,16
+1087,treino,B,Burundi,,80.33,0.0,0,0
+1088,treino,D,"Tanzania, United Republic Of",Washed / Wet,80.33,0.0,0,5
+1089,treino,D,"Tanzania, United Republic Of",Washed / Wet,80.33,0.0,0,5
+1090,treino,B,Taiwan,Other,80.33,0.0,0,0
+1091,treino,D,Guatemala,Washed / Wet,80.33,0.0,1,4
+1092,treino,D,Mexico,Semi-washed / Semi-pulped,80.33,0.0,0,21
+1093,treino,D,United States (Hawaii),Washed / Wet,80.33,0.0,5,7
+1095,treino,B,Brazil,Natural / Dry,80.25,1.0,0,1
+1098,treino,D,Myanmar,Natural / Dry,80.25,0.0,1,26
+1101,treino,D,United States (Hawaii),Natural / Dry,80.25,0.0,4,13
+1102,treino,A,Colombia,Washed / Wet,80.25,0.0,0,0
+1103,treino,B,Taiwan,Semi-washed / Semi-pulped,80.25,0.0,0,0
+1104,treino,D,Guatemala,Washed / Wet,80.25,0.0,1,12
+1105,treino,D,Mexico,Washed / Wet,80.25,0.0,2,8
+1106,treino,B,Vietnam,Other,80.17,0.0,0,2
+1107,treino,D,Nicaragua,Washed / Wet,80.17,0.0,0,2
+1108,treino,B,Honduras,Washed / Wet,80.17,0.0,0,0
+1109,treino,D,Guatemala,Washed / Wet,80.17,0.0,0,2
+1110,treino,D,Mexico,Washed / Wet,80.17,0.0,0,2
+1111,treino,B,Mexico,Washed / Wet,80.17,0.0,1,2
+1112,treino,D,Mexico,Washed / Wet,80.17,0.0,0,12
+1113,treino,D,Guatemala,Washed / Wet,80.17,0.0,0,5
+1114,treino,B,United States (Hawaii),,80.17,0.0,12,1
+1115,treino,D,Brazil,Pulped natural / honey,80.08,0.0,0,5
+1116,treino,B,Taiwan,Washed / Wet,80.08,0.0,0,0
+1117,treino,D,Nicaragua,Natural / Dry,80.08,0.0,0,4
+1118,treino,B,Taiwan,Other,80.08,0.0,0,0
+1119,treino,B,Taiwan,Washed / Wet,80.08,0.0,0,0
+1120,treino,B,Taiwan,Semi-washed / Semi-pulped,80.08,0.0,0,0
+1121,treino,B,Mexico,Washed / Wet,80.08,0.0,0,0
+1122,treino,D,Mexico,Washed / Wet,80.08,0.0,1,17
+1123,treino,D,Nicaragua,Washed / Wet,80.0,0.0,0,5
+1124,treino,D,Myanmar,Washed / Wet,80.0,0.0,0,4
+1125,treino,B,Mexico,Washed / Wet,80.0,0.0,0,2
+1126,treino,B,Taiwan,Washed / Wet,80.0,0.0,0,0
+1127,treino,B,Thailand,Washed / Wet,80.0,0.0,0,0
+1128,treino,D,Mexico,Washed / Wet,80.0,0.0,0,9
+1131,treino,A,Colombia,Washed / Wet,79.92,0.0,0,1
+1132,treino,D,United States (Hawaii),Natural / Dry,79.92,0.0,1,3
+1133,treino,D,Mexico,Washed / Wet,79.92,0.0,0,4
+1134,treino,D,Mexico,Washed / Wet,79.92,0.0,1,7
+1135,treino,B,Mexico,Washed / Wet,79.92,0.0,0,0
+1137,treino,D,Mexico,Natural / Dry,79.92,0.0,0,6
+1138,treino,B,Mexico,Washed / Wet,79.92,0.0,0,0
+1139,treino,B,United States (Hawaii),,79.92,0.0,3,0
+1140,treino,D,Kenya,Washed / Wet,79.83,1.0,0,5
+1141,treino,B,Guatemala,Washed / Wet,79.83,0.0,0,2
+1142,treino,D,Nicaragua,Washed / Wet,79.83,0.0,0,0
+1143,treino,D,Mexico,Washed / Wet,79.83,0.0,0,3
+1144,treino,D,United States (Hawaii),Natural / Dry,79.83,0.0,7,10
+1145,treino,C,Guatemala,Washed / Wet,79.75,4.0,0,1
+1146,treino,B,Taiwan,Natural / Dry,79.75,0.0,0,0
+1147,treino,D,Taiwan,Washed / Wet,79.75,0.0,0,0
+1148,treino,D,Thailand,Washed / Wet,79.75,0.0,0,0
+1149,treino,D,Peru,Washed / Wet,79.75,0.0,1,2
+1150,treino,A,Costa Rica,Washed / Wet,79.75,0.0,0,4
+1151,treino,D,Mexico,Washed / Wet,79.75,0.0,0,4
+1152,treino,D,Mexico,Washed / Wet,79.75,0.0,0,4
+1153,treino,D,Mexico,Washed / Wet,79.75,0.0,0,5
+1154,treino,D,Mexico,Washed / Wet,79.75,0.0,0,0
+1156,treino,B,Guatemala,Washed / Wet,79.75,0.0,0,4
+1158,treino,C,Guatemala,Washed / Wet,79.67,2.0,0,1
+1160,treino,D,Thailand,Washed / Wet,79.67,0.0,0,0
+1161,treino,D,Guatemala,Washed / Wet,79.67,0.0,0,6
+1162,treino,D,Mexico,Washed / Wet,79.67,0.0,0,6
+1163,treino,D,Mexico,Washed / Wet,79.67,0.0,5,6
+1165,treino,D,Thailand,,79.67,0.0,1,0
+1166,treino,D,Mexico,Washed / Wet,79.58,0.0,0,11
+1167,treino,D,Mexico,Washed / Wet,79.58,0.0,0,5
+1168,treino,D,Colombia,,79.58,0.0,0,4
+1169,treino,D,Guatemala,,79.58,0.0,1,19
+1171,treino,D,Taiwan,Natural / Dry,79.5,0.0,0,1
+1172,treino,B,Colombia,Washed / Wet,79.5,0.0,0,2
+1173,treino,D,Mexico,Washed / Wet,79.5,0.0,1,20
+1174,treino,D,Mexico,Washed / Wet,79.5,0.0,0,5
+1175,treino,B,Guatemala,Washed / Wet,79.42,0.0,0,2
+1176,treino,D,Guatemala,Washed / Wet,79.42,0.0,1,4
+1177,treino,D,Mexico,Washed / Wet,79.42,0.0,0,30
+1179,treino,D,Colombia,Washed / Wet,79.33,0.0,0,3
+1180,treino,D,Mexico,Washed / Wet,79.33,0.0,0,23
+1181,treino,D,Mexico,Washed / Wet,79.33,0.0,0,19
+1182,treino,D,Guatemala,Washed / Wet,79.33,0.0,0,6
+1183,treino,D,Taiwan,Washed / Wet,79.25,0.0,0,0
+1184,treino,D,Mexico,Washed / Wet,79.25,0.0,0,10
+1185,treino,B,Guatemala,Washed / Wet,79.17,0.0,0,0
+1186,treino,D,Honduras,Washed / Wet,79.17,0.0,0,5
+1187,treino,C,Guatemala,Washed / Wet,79.17,8.0,0,6
+1188,treino,D,Guatemala,Washed / Wet,79.17,0.0,0,6
+1189,treino,D,Costa Rica,Washed / Wet,79.17,0.0,5,20
+1190,treino,D,Mexico,Washed / Wet,79.17,0.0,0,8
+1193,treino,B,Guatemala,Washed / Wet,79.08,0.0,0,1
+1194,treino,D,United States (Puerto Rico),Washed / Wet,79.08,0.0,0,0
+1195,treino,D,Mexico,Washed / Wet,79.08,0.0,0,2
+1196,treino,D,Mexico,Washed / Wet,79.08,0.0,0,45
+1197,treino,B,Mexico,Washed / Wet,79.08,0.0,0,0
+1199,treino,D,Guatemala,Washed / Wet,79.0,0.0,0,3
+1200,treino,D,Honduras,Washed / Wet,79.0,0.0,0,12
+1201,treino,B,Peru,Washed / Wet,79.0,0.0,0,4
+1202,treino,D,Mexico,Natural / Dry,79.0,0.0,0,12
+1203,treino,D,Mexico,Semi-washed / Semi-pulped,79.0,0.0,3,17
+1204,treino,D,Mexico,Washed / Wet,79.0,0.0,7,38
+1206,treino,D,Mexico,Washed / Wet,78.92,0.0,0,0
+1207,treino,D,Nicaragua,Other,78.83,2.0,0,4
+1208,treino,D,United States (Hawaii),Natural / Dry,78.75,0.0,5,8
+1209,treino,D,Guatemala,Washed / Wet,78.75,0.0,1,8
+1211,treino,D,Mexico,Semi-washed / Semi-pulped,78.75,0.0,0,0
+1213,treino,D,China,Washed / Wet,78.67,0.0,0,5
+1215,treino,C,Nicaragua,,78.58,5.0,1,7
+1216,treino,D,Nicaragua,Natural / Dry,78.58,0.0,1,1
+1217,treino,D,Guatemala,Washed / Wet,78.58,0.0,0,3
+1218,treino,D,Taiwan,Washed / Wet,78.58,0.0,0,0
+1220,treino,A,Mexico,Washed / Wet,78.58,0.0,0,1
+1221,treino,B,United States (Hawaii),,78.58,0.0,0,0
+1222,treino,D,Mexico,Washed / Wet,78.5,0.0,0,0
+1223,treino,D,Mexico,Washed / Wet,78.5,0.0,0,14
+1224,treino,D,Mexico,Washed / Wet,78.5,0.0,1,3
+1226,treino,D,Mexico,Washed / Wet,78.42,0.0,0,0
+1227,treino,A,United States (Hawaii),Natural / Dry,78.33,0.0,0,0
+1228,treino,D,Guatemala,Washed / Wet,78.33,0.0,0,2
+1229,treino,D,Guatemala,Washed / Wet,78.33,0.0,1,4
+1230,treino,D,Mexico,Natural / Dry,78.33,0.0,31,47
+1231,treino,D,Guatemala,Washed / Wet,78.33,0.0,0,9
+1232,treino,D,United States (Hawaii),Natural / Dry,78.25,0.0,2,8
+1233,treino,D,United States (Hawaii),Natural / Dry,78.25,0.0,4,31
+1236,treino,D,Taiwan,Washed / Wet,78.0,0.0,3,4
+1237,treino,D,Honduras,Natural / Dry,78.0,0.0,2,6
+1238,treino,D,United States (Hawaii),Natural / Dry,78.0,0.0,2,3
+1239,treino,D,Guatemala,Washed / Wet,78.0,0.0,1,2
+1240,treino,D,China,Washed / Wet,78.0,0.0,0,28
+1241,treino,D,Guatemala,Washed / Wet,78.0,0.0,3,9
+1242,treino,D,Mexico,Washed / Wet,78.0,0.0,2,7
+1243,treino,D,Colombia,,78.0,0.0,1,3
+1244,treino,D,Costa Rica,Washed / Wet,77.92,0.0,2,4
+1245,treino,D,Mexico,Washed / Wet,77.92,0.0,0,3
+1246,treino,D,Guatemala,Washed / Wet,77.92,0.0,0,7
+1247,treino,D,Nicaragua,,77.83,0.0,0,0
+1248,treino,D,Brazil,Washed / Wet,77.83,0.0,0,2
+1249,treino,D,Guatemala,Washed / Wet,77.83,0.0,0,2
+1250,treino,D,Taiwan,Washed / Wet,77.67,0.0,0,0
+1251,treino,B,United States (Hawaii),Natural / Dry,77.58,0.0,1,5
+1252,treino,D,Mexico,Washed / Wet,77.5,0.0,0,3
+1253,treino,D,Guatemala,Washed / Wet,77.42,0.0,2,15
+1254,treino,D,Brazil,Natural / Dry,77.33,0.0,0,3
+1255,treino,D,Guatemala,Washed / Wet,77.33,0.0,1,2
+1256,treino,D,Mexico,Washed / Wet,77.33,0.0,4,5
+1257,treino,D,Haiti,Washed / Wet,77.25,0.0,0,1
+1258,treino,D,United States (Hawaii),Natural / Dry,77.25,0.0,1,5
+1259,treino,D,Mexico,Washed / Wet,77.17,0.0,1,11
+1260,treino,A,Peru,Washed / Wet,77.0,0.0,7,9
+1261,treino,C,India,Natural / Dry,76.83,7.0,0,0
+1263,treino,D,Guatemala,Washed / Wet,76.5,0.0,0,4
+1264,treino,D,Mexico,Washed / Wet,76.42,0.0,0,14
+1265,treino,D,Guatemala,Washed / Wet,76.33,0.0,0,8
+1266,treino,D,Guatemala,Washed / Wet,76.33,0.0,0,5
+1267,treino,D,United States (Hawaii),Natural / Dry,76.25,0.0,0,0
+1268,treino,D,United States (Hawaii),Natural / Dry,76.17,0.0,0,3
+1269,treino,D,Mexico,Washed / Wet,76.17,0.0,2,4
+1270,treino,D,Indonesia,Natural / Dry,76.17,0.0,4,26
+1271,treino,D,Mexico,Washed / Wet,76.08,0.0,0,12
+1272,treino,D,Honduras,Natural / Dry,76.0,0.0,0,7
+1273,treino,D,Philippines,Washed / Wet,75.83,0.0,0,2
+1274,treino,D,Brazil,Natural / Dry,75.67,1.0,0,6
+1275,treino,D,Guatemala,Washed / Wet,75.58,0.0,0,15
+1276,treino,D,Guatemala,Washed / Wet,75.58,0.0,0,10
+1277,treino,D,Mexico,Washed / Wet,75.5,0.0,4,20
+1278,treino,D,Mexico,Washed / Wet,75.17,0.0,0,20
+1280,treino,D,Mexico,Washed / Wet,75.17,0.0,23,29
+1281,treino,D,Mexico,Washed / Wet,75.0,0.0,15,7
+1282,treino,D,Mexico,Washed / Wet,74.92,0.0,0,6
+1283,treino,D,Mexico,Washed / Wet,74.83,0.0,0,30
+1284,treino,D,Guatemala,Washed / Wet,74.75,0.0,0,8
+1285,treino,D,Guatemala,Washed / Wet,74.75,0.0,0,10
+1286,treino,D,Mexico,Washed / Wet,74.67,0.0,0,7
+1287,treino,D,United States (Hawaii),Natural / Dry,74.42,0.0,1,2
+1288,treino,D,Guatemala,Washed / Wet,74.33,0.0,1,1
+1290,treino,D,Mexico,Washed / Wet,74.0,0.0,0,27
+1291,treino,D,Mexico,Washed / Wet,73.83,0.0,0,19
+1292,treino,D,United States (Hawaii),Natural / Dry,73.67,0.0,9,17
+1294,treino,D,Honduras,Washed / Wet,73.42,0.0,1,16
+1295,treino,D,Mexico,Washed / Wet,72.92,0.0,1,1
+1296,treino,B,Colombia,Natural / Dry,72.83,0.0,0,15
+1297,treino,D,United States (Hawaii),Natural / Dry,72.58,0.0,5,9
+1298,treino,D,Haiti,,72.33,0.0,1,0
+1299,treino,D,Costa Rica,Washed / Wet,71.75,0.0,0,7
+1301,treino,D,Mexico,Washed / Wet,71.0,0.0,0,0
+1302,treino,D,Mexico,Washed / Wet,70.75,0.0,0,1
+1303,treino,D,Brazil,Natural / Dry,70.67,1.0,0,55
+1304,treino,D,Honduras,Washed / Wet,69.33,0.0,0,4
+1305,treino,D,Honduras,Washed / Wet,69.17,0.0,0,3
+1306,treino,D,Honduras,Washed / Wet,69.17,0.0,0,4
+1308,treino,D,Haiti,Natural / Dry,67.92,0.0,8,16
+1309,treino,D,Nicaragua,Other,63.08,0.0,1,5
+1310,treino,D,Guatemala,Washed / Wet,59.83,0.0,0,4
+7,teste,A,Peru,Washed / Wet,88.75,0.0,0,0
+8,teste,A,Ethiopia,,88.67,0.0,0,0
+9,teste,A,Ethiopia,,88.42,0.0,0,0
+15,teste,A,Ethiopia,,87.83,0.0,0,2
+18,teste,A,Ethiopia,,87.33,0.0,0,2
+27,teste,A,Ethiopia,,86.92,0.0,0,2
+29,teste,A,Honduras,,86.67,0.0,0,3
+39,teste,A,Ethiopia,,86.25,0.0,0,2
+45,teste,A,Kenya,Natural / Dry,86.08,0.0,0,2
+47,teste,A,Uganda,Semi-washed / Semi-pulped,86.0,0.0,0,0
+51,teste,A,Ethiopia,,86.0,0.0,0,4
+72,teste,A,Uganda,Washed / Wet,85.42,0.0,0,5
+81,teste,A,Kenya,Washed / Wet,85.33,0.0,0,6
+82,teste,A,Ethiopia,,85.33,0.0,0,2
+83,teste,A,Ethiopia,,85.33,0.0,0,3
+95,teste,A,Ethiopia,,85.08,0.0,0,5
+98,teste,A,Colombia,Washed / Wet,85.0,0.0,0,3
+99,teste,A,Costa Rica,Washed / Wet,85.0,1.0,1,1
+107,teste,C,Colombia,Washed / Wet,84.92,6.0,1,2
+108,teste,A,Colombia,Washed / Wet,84.92,0.0,0,1
+111,teste,A,Colombia,Washed / Wet,84.92,0.0,0,3
+119,teste,A,Ethiopia,,84.83,0.0,0,2
+121,teste,A,Thailand,Pulped natural / honey,84.75,0.0,0,0
+126,teste,A,El Salvador,Washed / Wet,84.67,0.0,0,2
+127,teste,A,Indonesia,Washed / Wet,84.67,0.0,0,7
+128,teste,A,Japan,Pulped natural / honey,84.67,0.0,0,0
+131,teste,A,Costa Rica,Washed / Wet,84.67,0.0,0,0
+144,teste,A,Ethiopia,,84.67,0.0,0,3
+145,teste,A,Kenya,Washed / Wet,84.58,0.0,0,5
+146,teste,A,Colombia,Washed / Wet,84.58,0.0,0,4
+147,teste,A,Colombia,Washed / Wet,84.58,1.0,0,5
+152,teste,A,Colombia,Washed / Wet,84.58,0.0,0,5
+162,teste,A,Costa Rica,Washed / Wet,84.5,0.0,0,0
+168,teste,A,Mexico,Washed / Wet,84.5,0.0,0,4
+173,teste,A,Indonesia,Other,84.42,0.0,0,3
+175,teste,A,Colombia,Washed / Wet,84.42,0.0,0,3
+179,teste,A,Ethiopia,,84.42,0.0,0,2
+181,teste,A,Honduras,,84.33,0.0,0,3
+183,teste,A,Honduras,Washed / Wet,84.33,1.0,0,2
+184,teste,C,Colombia,,84.33,2.0,0,4
+193,teste,A,Thailand,Natural / Dry,84.25,0.0,0,0
+198,teste,A,Colombia,Washed / Wet,84.25,0.0,0,3
+199,teste,A,Colombia,Washed / Wet,84.25,0.0,4,2
+202,teste,A,"Tanzania, United Republic Of",Washed / Wet,84.25,0.0,0,7
+209,teste,A,Mexico,Washed / Wet,84.25,0.0,0,4
+212,teste,A,Colombia,Washed / Wet,84.17,0.0,0,2
+213,teste,A,Costa Rica,Washed / Wet,84.17,0.0,0,2
+217,teste,A,Colombia,Washed / Wet,84.17,0.0,0,0
+218,teste,A,Nicaragua,Natural / Dry,84.17,0.0,0,0
+236,teste,A,Colombia,Washed / Wet,84.08,0.0,0,2
+241,teste,C,Costa Rica,Washed / Wet,84.0,2.0,1,13
+243,teste,A,Honduras,Washed / Wet,84.0,0.0,0,5
+250,teste,A,Colombia,Washed / Wet,84.0,0.0,0,3
+254,teste,A,Kenya,Washed / Wet,84.0,0.0,0,2
+269,teste,A,Colombia,Washed / Wet,83.92,0.0,0,1
+273,teste,A,Mexico,Washed / Wet,83.92,0.0,0,2
+276,teste,C,Colombia,,83.83,2.0,1,0
+287,teste,A,Ecuador,Natural / Dry,83.83,0.0,0,0
+290,teste,A,Mexico,Natural / Dry,83.83,0.0,0,2
+291,teste,A,Mexico,Natural / Dry,83.83,0.0,0,4
+293,teste,A,Thailand,,83.83,0.0,0,2
+295,teste,A,Ethiopia,,83.83,0.0,0,3
+300,teste,A,Colombia,Washed / Wet,83.75,0.0,1,4
+305,teste,A,Colombia,Washed / Wet,83.75,0.0,0,5
+317,teste,A,Honduras,Washed / Wet,83.67,0.0,0,2
+326,teste,A,Colombia,Washed / Wet,83.67,0.0,0,1
+338,teste,A,Colombia,Washed / Wet,83.58,0.0,0,4
+340,teste,A,Colombia,Washed / Wet,83.58,0.0,0,3
+348,teste,A,Colombia,Washed / Wet,83.58,0.0,0,3
+349,teste,A,Mexico,Washed / Wet,83.58,0.0,0,2
+357,teste,A,Colombia,Washed / Wet,83.5,0.0,0,4
+359,teste,A,Indonesia,Semi-washed / Semi-pulped,83.5,0.0,0,8
+370,teste,B,Mexico,Washed / Wet,83.5,0.0,0,0
+372,teste,A,Colombia,Washed / Wet,83.5,0.0,0,0
+373,teste,A,Guatemala,Washed / Wet,83.5,0.0,3,12
+382,teste,B,Thailand,Washed / Wet,83.42,0.0,0,0
+383,teste,A,El Salvador,Washed / Wet,83.42,0.0,0,0
+385,teste,B,Brazil,Semi-washed / Semi-pulped,83.42,0.0,0,6
+398,teste,B,Colombia,Washed / Wet,83.33,0.0,0,0
+399,teste,B,Colombia,Washed / Wet,83.33,0.0,1,2
+417,teste,B,Mexico,Washed / Wet,83.25,0.0,0,0
+418,teste,B,Costa Rica,Pulped natural / honey,83.25,0.0,0,0
+422,teste,B,Brazil,,83.25,0.0,0,4
+432,teste,B,Mexico,Washed / Wet,83.25,0.0,0,7
+437,teste,B,Colombia,Washed / Wet,83.25,0.0,0,0
+450,teste,B,El Salvador,Washed / Wet,83.17,0.0,0,0
+456,teste,B,Colombia,Washed / Wet,83.17,0.0,0,4
+468,teste,B,Colombia,Washed / Wet,83.17,0.0,1,2
+471,teste,B,Mexico,Washed / Wet,83.17,0.0,0,5
+474,teste,A,Guatemala,Washed / Wet,83.17,0.0,0,10
+478,teste,A,Ethiopia,,83.17,0.0,0,0
+480,teste,C,Colombia,Washed / Wet,83.08,2.0,1,5
+484,teste,B,Brazil,Natural / Dry,83.08,0.0,0,13
+493,teste,A,Colombia,,83.08,0.0,0,0
+514,teste,B,Colombia,Washed / Wet,83.0,0.0,1,1
+518,teste,B,Colombia,Washed / Wet,83.0,0.0,1,2
+521,teste,B,Mexico,Washed / Wet,83.0,0.0,5,8
+526,teste,B,Colombia,Washed / Wet,83.0,0.0,0,0
+528,teste,B,Colombia,,83.0,0.0,0,1
+535,teste,A,El Salvador,Washed / Wet,82.92,0.0,0,1
+536,teste,B,Colombia,Washed / Wet,82.92,0.0,0,1
+550,teste,B,Colombia,Washed / Wet,82.92,0.0,0,2
+556,teste,A,Mexico,Washed / Wet,82.92,0.0,1,4
+558,teste,B,Colombia,,82.92,0.0,0,0
+560,teste,B,Kenya,Washed / Wet,82.83,0.0,0,3
+563,teste,B,El Salvador,Washed / Wet,82.83,0.0,0,4
+572,teste,B,Colombia,Washed / Wet,82.83,0.0,0,3
+573,teste,B,"Tanzania, United Republic Of",Washed / Wet,82.83,0.0,0,5
+575,teste,B,Mexico,Washed / Wet,82.83,0.0,0,7
+577,teste,B,Mexico,Washed / Wet,82.83,0.0,0,2
+584,teste,B,Indonesia,Other,82.75,0.0,0,15
+587,teste,B,El Salvador,Washed / Wet,82.75,0.0,0,4
+589,teste,C,Honduras,Natural / Dry,82.75,1.0,0,6
+593,teste,B,Colombia,Washed / Wet,82.75,0.0,0,2
+604,teste,B,Colombia,Washed / Wet,82.75,0.0,0,3
+611,teste,B,El Salvador,Washed / Wet,82.67,0.0,0,7
+615,teste,B,Brazil,Natural / Dry,82.67,0.0,0,9
+622,teste,B,Thailand,Washed / Wet,82.67,0.0,0,0
+627,teste,B,Mexico,Washed / Wet,82.67,0.0,0,2
+633,teste,B,Colombia,,82.67,0.0,0,2
+638,teste,C,Brazil,,82.58,9.0,1,2
+641,teste,B,Thailand,Washed / Wet,82.58,0.0,0,1
+642,teste,B,"Tanzania, United Republic Of",Washed / Wet,82.58,0.0,0,1
+652,teste,B,Colombia,Washed / Wet,82.58,0.0,2,2
+655,teste,B,Indonesia,Washed / Wet,82.5,0.0,0,5
+659,teste,B,Thailand,Washed / Wet,82.5,0.0,0,0
+672,teste,B,Colombia,Washed / Wet,82.5,0.0,1,3
+680,teste,A,Colombia,Washed / Wet,82.42,0.0,0,1
+682,teste,C,Brazil,,82.42,1.0,0,0
+692,teste,B,Colombia,Washed / Wet,82.42,0.0,0,9
+699,teste,B,Mexico,Washed / Wet,82.42,0.0,0,0
+706,teste,C,Honduras,Washed / Wet,82.33,1.0,0,8
+714,teste,B,Brazil,Natural / Dry,82.33,0.0,0,10
+725,teste,B,Mexico,Washed / Wet,82.33,0.0,0,3
+739,teste,A,El Salvador,Washed / Wet,82.25,0.0,0,0
+754,teste,B,Colombia,Washed / Wet,82.25,0.0,0,0
+756,teste,B,Colombia,,82.25,0.0,0,2
+758,teste,C,Honduras,Washed / Wet,82.17,1.0,0,2
+766,teste,B,Brazil,Natural / Dry,82.17,0.0,0,1
+767,teste,B,"Tanzania, United Republic Of",Washed / Wet,82.17,0.0,0,1
+778,teste,B,Indonesia,Washed / Wet,82.08,0.0,0,3
+782,teste,B,Costa Rica,Washed / Wet,82.08,0.0,0,0
+789,teste,B,Mexico,Washed / Wet,82.08,0.0,3,13
+795,teste,B,Honduras,Washed / Wet,82.0,0.0,0,1
+796,teste,C,Honduras,Natural / Dry,82.0,1.0,0,7
+799,teste,B,Laos,Washed / Wet,82.0,0.0,0,0
+806,teste,B,Colombia,Washed / Wet,82.0,0.0,0,1
+809,teste,B,Mexico,Washed / Wet,82.0,0.0,0,1
+814,teste,B,Guatemala,Washed / Wet,82.0,0.0,0,10
+815,teste,B,Colombia,,82.0,0.0,0,2
+818,teste,B,Honduras,Washed / Wet,81.92,0.0,0,1
+820,teste,B,El Salvador,Washed / Wet,81.92,0.0,0,2
+822,teste,B,"Tanzania, United Republic Of",Washed / Wet,81.92,0.0,0,4
+830,teste,B,Mexico,Washed / Wet,81.92,0.0,0,4
+835,teste,B,Costa Rica,Pulped natural / honey,81.83,0.0,1,4
+837,teste,C,Indonesia,Other,81.83,1.0,0,0
+844,teste,B,Costa Rica,Washed / Wet,81.83,0.0,0,0
+851,teste,B,Colombia,Washed / Wet,81.83,0.0,2,0
+870,teste,B,Colombia,,81.75,0.0,0,0
+877,teste,C,Colombia,,81.67,1.0,0,1
+880,teste,B,"Tanzania, United Republic Of",Washed / Wet,81.67,0.0,0,7
+893,teste,B,Mexico,Washed / Wet,81.67,0.0,0,2
+900,teste,B,"Tanzania, United Republic Of",Washed / Wet,81.58,0.0,0,5
+908,teste,B,Thailand,,81.58,0.0,0,0
+924,teste,B,Mexico,Washed / Wet,81.5,0.0,0,2
+925,teste,B,Mexico,Washed / Wet,81.5,0.0,0,5
+933,teste,B,Colombia,,81.5,0.0,1,0
+951,teste,B,Colombia,Washed / Wet,81.33,0.0,0,0
+952,teste,C,Honduras,Washed / Wet,81.33,2.0,0,3
+960,teste,D,Mexico,Washed / Wet,81.33,0.0,4,13
+971,teste,B,Mexico,Washed / Wet,81.25,0.0,0,1
+973,teste,B,"Tanzania, United Republic Of",Washed / Wet,81.17,0.0,0,2
+975,teste,B,Costa Rica,Washed / Wet,81.17,0.0,0,0
+977,teste,B,Thailand,Washed / Wet,81.17,0.0,0,0
+982,teste,B,Brazil,Natural / Dry,81.17,0.0,0,3
+983,teste,D,Mexico,Natural / Dry,81.17,0.0,3,7
+988,teste,B,Brazil,Natural / Dry,81.08,0.0,5,8
+999,teste,C,Brazil,Pulped natural / honey,81.0,6.0,0,9
+1000,teste,C,El Salvador,Washed / Wet,81.0,2.0,0,6
+1001,teste,C,Brazil,Pulped natural / honey,81.0,2.0,0,3
+1003,teste,C,Colombia,Washed / Wet,81.0,4.0,0,4
+1007,teste,A,Brazil,Natural / Dry,81.0,0.0,0,0
+1038,teste,B,Brazil,Natural / Dry,80.75,0.0,0,1
+1039,teste,B,Myanmar,Washed / Wet,80.75,0.0,0,2
+1042,teste,B,Honduras,Natural / Dry,80.75,0.0,0,2
+1051,teste,B,Indonesia,Semi-washed / Semi-pulped,80.67,0.0,0,1
+1055,teste,B,Mexico,Washed / Wet,80.67,0.0,0,4
+1060,teste,B,Colombia,,80.67,0.0,0,2
+1061,teste,B,Brazil,,80.58,0.0,0,7
+1068,teste,B,Colombia,,80.58,0.0,0,2
+1072,teste,B,Mauritius,,80.5,0.0,0,0
+1073,teste,B,Brazil,Semi-washed / Semi-pulped,80.5,0.0,0,3
+1074,teste,B,Myanmar,Washed / Wet,80.5,0.0,0,2
+1085,teste,D,Mexico,Washed / Wet,80.42,0.0,2,4
+1094,teste,B,Ethiopia,,80.33,0.0,0,1
+1096,teste,D,Honduras,Natural / Dry,80.25,0.0,0,4
+1097,teste,B,Mexico,Washed / Wet,80.25,0.0,0,2
+1099,teste,B,Myanmar,Natural / Dry,80.25,0.0,0,1
+1100,teste,D,Nicaragua,Washed / Wet,80.25,0.0,0,2
+1129,teste,D,Mexico,Washed / Wet,80.0,0.0,0,12
+1130,teste,A,Ethiopia,,80.0,0.0,0,2
+1136,teste,D,Mexico,Washed / Wet,79.92,0.0,0,3
+1155,teste,D,Mexico,Washed / Wet,79.75,0.0,1,22
+1157,teste,D,Mexico,Washed / Wet,79.75,0.0,0,7
+1159,teste,D,El Salvador,Washed / Wet,79.67,0.0,0,12
+1164,teste,D,Mexico,Washed / Wet,79.67,0.0,0,9
+1170,teste,D,Nicaragua,Natural / Dry,79.5,0.0,0,6
+1178,teste,D,Cote d?Ivoire,Washed / Wet,79.33,0.0,1,2
+1191,teste,D,Mexico,Washed / Wet,79.17,0.0,0,34
+1192,teste,D,Mexico,,79.17,0.0,0,8
+1198,teste,D,,,79.08,0.0,0,3
+1205,teste,D,Mexico,Washed / Wet,78.92,0.0,0,8
+1210,teste,D,Mexico,Washed / Wet,78.75,0.0,0,0
+1212,teste,B,Mexico,Washed / Wet,78.75,0.0,0,0
+1214,teste,D,Mexico,Washed / Wet,78.67,0.0,0,2
+1219,teste,D,Mexico,Washed / Wet,78.58,0.0,0,1
+1225,teste,D,Brazil,Natural / Dry,78.42,0.0,3,4
+1234,teste,D,Indonesia,Washed / Wet,78.17,0.0,0,1
+1235,teste,D,Mexico,Washed / Wet,78.08,0.0,0,3
+1262,teste,D,Mexico,,76.75,0.0,0,0
+1279,teste,D,Mexico,Washed / Wet,75.17,0.0,0,8
+1289,teste,D,Mexico,Washed / Wet,74.33,0.0,3,11
+1293,teste,D,Brazil,,73.5,1.0,0,0
+1300,teste,D,Mexico,Washed / Wet,71.08,0.0,4,24
+1307,teste,D,Mexico,Washed / Wet,68.33,0.0,0,20

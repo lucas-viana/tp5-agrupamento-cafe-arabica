@@ -1,0 +1,7 @@
+# Mantém os arquivos CSV byte a byte (o README informa o SHA-256 da base).
+*.csv -text
+*.png binary
+*.pdf binary
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
